@@ -1144,7 +1144,6 @@ async function initializeClimateMap() {
 
     requestAnimationFrame(() => {
       state.climateMap.map.invalidateSize({ pan: false, animate: false });
-      fitClimateMapToCorrientes();
     });
     if ('ResizeObserver' in window) {
       state.climateMap.resizeObserver = new ResizeObserver(() => scheduleClimateMapInvalidate(100));
@@ -1267,8 +1266,11 @@ async function exportClimateMapPng() {
   const visual = document.querySelector('.climate-map-visual');
   const button = $('climateExportPngButton');
   if (!visual || typeof html2canvas !== 'function') return showClimateMapMessage('La exportación PNG no está disponible.', 4500);
+  const legendDrawer = visual.querySelector('.climate-legend-drawer');
+  const legendWasOpen = legendDrawer?.open;
   button.disabled = true;
   visual.classList.add('climate-map-exporting');
+  if (legendDrawer) legendDrawer.open = true;
   try {
     const canvas = await html2canvas(visual, { useCORS: true, allowTaint: false, backgroundColor: '#eef4f2', scale: Math.min(2, window.devicePixelRatio || 1) });
     const link = document.createElement('a');
@@ -1279,6 +1281,7 @@ async function exportClimateMapPng() {
     console.warn(`No se pudo exportar el mapa: ${error.message}`);
     showClimateMapMessage('No fue posible exportar la vista. Alguna capa remota puede restringir la captura.', 5500);
   } finally {
+    if (legendDrawer) legendDrawer.open = legendWasOpen;
     visual.classList.remove('climate-map-exporting');
     button.disabled = false;
   }
@@ -1411,7 +1414,7 @@ function replaceClimatePointLayer(source, records, markerFactory) {
   applyClimatePointSourceVisibility(source, false);
   updateClimatePointSummary();
   if (state.climateMap.selectedDepartment) {
-    renderHydrometrySummary(state.climateMap.statuses.get(state.climateMap.selectedDepartment) || { department: state.climateMap.selectedDepartment }, state.climateMap.selectedStation);
+    renderClimateDepartmentDetail(state.climateMap.statuses.get(state.climateMap.selectedDepartment) || { department: state.climateMap.selectedDepartment });
   }
 }
 
@@ -1422,7 +1425,32 @@ function applyClimatePointSourceVisibility(source, updateSummary = true) {
   const visible = state.climateMap.mode === 'departments' && (control ? control.checked && !control.disabled : true);
   if (visible && !state.climateMap.map.hasLayer(layer)) layer.addTo(state.climateMap.map);
   if (!visible && state.climateMap.map.hasLayer(layer)) state.climateMap.map.removeLayer(layer);
+  if (['ina', 'snih', 'salto'].includes(source)) spreadOverlappingHydrometryMarkers();
   if (updateSummary) updateClimatePointSummary();
+}
+
+// Separate coincident icons visually, without changing coordinates or records.
+function spreadOverlappingHydrometryMarkers() {
+  const map = state.climateMap.map;
+  if (!map) return;
+  const groups = new Map();
+  ['ina', 'snih', 'salto'].forEach(source => {
+    const layer = state.climateMap.pointLayers.get(source);
+    if (!layer || !map.hasLayer(layer)) return;
+    layer.eachLayer(marker => {
+      if (!marker.__climateStation) return;
+      const station = marker.__climateStation;
+      const key = `${Number(station.lat).toFixed(5)},${Number(station.lng).toFixed(5)}`;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(marker);
+    });
+  });
+  groups.forEach(markers => markers.forEach((marker, index) => {
+    const dx = (index - (markers.length - 1) / 2) * 22;
+    if (marker.__visualOffset === dx) return;
+    marker.__visualOffset = dx;
+    marker.setIcon(L.divIcon({ ...marker.options.icon.options, iconAnchor: [9 - dx, 9] }));
+  }));
 }
 
 function updateClimatePointSummary() {
@@ -1457,7 +1485,8 @@ function renderClimatePointLegend() {
   const geoglowsControl = document.querySelector('[data-point-source="geoglows"]');
   const nasaVisible = nasaControl?.checked && !nasaControl.disabled;
   const geoglowsVisible = geoglowsControl?.checked && !geoglowsControl.disabled;
-  const sections = [`<div class="climate-legend-section"><strong>Lluvia departamental · ${escapeHtml(variable?.label || 'variable seleccionada')}</strong>${climateLegendItems(state.climateMap.variable).slice(0, 6).map(([color, label]) => `<span class="climate-legend-row"><i class="climate-legend-swatch" style="--legend-color:${color}"></i>${escapeHtml(label)}</span>`).join('')}</div>`];
+  const sections = [`<div class="climate-legend-section"><strong>Lluvia departamental · ${escapeHtml(variable?.label || 'variable seleccionada')}</strong>${climateLegendItems(state.climateMap.variable).map(([color, label]) => `<span class="climate-legend-row"><i class="climate-legend-swatch" style="--legend-color:${color}"></i>${escapeHtml(label)}</span>`).join('')}</div>`];
+  if (state.climateMap.operationalSignalsVisible !== false) sections.push(`<div class="climate-legend-section"><strong>Señales operativas · bordes</strong>${['attention','warning','critical'].map(key => `<span class="climate-legend-row"><i class="climate-legend-swatch climate-signal-swatch" style="--legend-color:${OPERATIONAL_SIGNAL_LEVELS[key].color}"></i>${escapeHtml(OPERATIONAL_SIGNAL_LEVELS[key].label)}</span>`).join('')}<small>No son alertas oficiales.</small></div>`);
   const heightVisible = ['ina', 'snih', 'salto'].some(source => document.querySelector(`[data-point-source="${source}"]`)?.checked);
   if (heightVisible) sections.push(hydrometryLegendMarkup());
   if (rainVisible) sections.push(`<div class="climate-legend-section"><strong>Respecto de lo habitual</strong>${RAIN_COMPARISON_SCALE.map(item => `<span class="climate-legend-row"><i class="climate-legend-swatch climate-point-swatch" style="--legend-color:${item.color}"></i>${item.label}</span>`).join('')}<span class="climate-legend-row"><i class="climate-legend-swatch climate-point-swatch" style="--legend-color:${CLIMATE_MAP_NEUTRAL}"></i>Sin referencia</span></div>`);
@@ -1509,6 +1538,12 @@ function updateClimatePointReference() {
   const raster = state.climateMap.wmsLayers.get(state.climateMap.activeHydrologyLayer)?.config;
   if (raster) text += ` · inundación satelital${raster.resolvedTime ? ` ${formatDate(raster.resolvedTime)}` : ''}`;
   if ($('climateHydrologyReference')) $('climateHydrologyReference').textContent = text;
+  const layerNames = { rain: 'Lluvias registradas', ina: 'INA', snih: 'SNIH', salto: 'Salto Grande', nasa: 'NASA POWER', geoglows: 'GEOGLOWS' };
+  const activeNames = visibleSources.map(source => layerNames[source] || source);
+  if (raster) activeNames.push(raster.shortLabel || raster.label || 'Satélite');
+  if ($('climateActiveLayers')) $('climateActiveLayers').textContent = `Capas activas: ${activeNames.length ? activeNames.join(' · ') : 'sin capas puntuales ni satelitales'}`;
+  const natureVisible = { rain: true, hydrometry: heightCount > 0 || visibleSources.some(source => heightSources.includes(source)), models: visibleSources.some(source => ['nasa', 'geoglows'].includes(source)), satellite: Boolean(raster) };
+  document.querySelectorAll?.('[data-climate-nature]').forEach(item => { item.hidden = !natureVisible[item.dataset.climateNature]; });
 }
 
 function rainComparisonColor(differencePct) {
@@ -2007,12 +2042,12 @@ function hydrometryTrend(station) {
 function hydrometryVisualState(station) {
   const height = station?.latestHeight || station || {};
   const status = normalizeSourceKey(height.status ?? station?.status);
-  const hasThreshold = [height.alertLevelM ?? station?.alertLevelM, height.evacuationLevelM ?? station?.evacuationLevelM, height.lowWaterLevelM ?? station?.lowWaterLevelM].some(validInaThreshold);
+  const hasThreshold = [height.alertLevelM ?? station?.alertLevelM, height.evacuationLevelM ?? station?.evacuationLevelM].some(validInaThreshold);
   if (!Number.isFinite(Number(height.valueM))) return { key: 'no-data', label: 'Sin dato suficiente', color: HYDROMETRY_STATE_COLORS['no-data'] };
   if (status.includes('evac') || inaHeightState(station).key === 'external-upper-2') return { key: 'evacuation', label: 'Evacuación', color: HYDROMETRY_STATE_COLORS.evacuation };
   if (status.includes('alert') || inaHeightState(station).key === 'external-upper-1') return { key: 'alert', label: 'Alerta', color: HYDROMETRY_STATE_COLORS.alert };
   if (status.includes('aguas bajas') || status.includes('agua baja') || status.includes('low') || inaHeightState(station).key === 'external-low') return { key: 'low', label: 'Aguas bajas', color: HYDROMETRY_STATE_COLORS.low };
-  if (status.includes('normal') || hasThreshold) return { key: 'normal', label: 'Sin superación de umbral', color: HYDROMETRY_STATE_COLORS.normal };
+  if (hasThreshold) return { key: 'normal', label: 'Sin superación de umbral', color: HYDROMETRY_STATE_COLORS.normal };
   return { key: 'no-threshold', label: 'Sin umbral', color: HYDROMETRY_STATE_COLORS['no-threshold'] };
 }
 
@@ -3391,8 +3426,9 @@ function climateMapTooltip(department) {
   const status = state.climateMap.statuses.get(department);
   const variable = CLIMATE_MAP_VARIABLES[state.climateMap.variable];
   const signal = status?.operationalSignal || calculateOperationalSignal(status || {});
-  const trigger = signal.rain.trigger;
-  const signalText = state.climateMap.operationalSignalsVisible === false ? '' : `<br><strong>Estado operativo: ${escapeHtml(signal.label)}</strong>${trigger ? `<br>Motivo: lluvia ${escapeHtml(trigger.windowLabel)} = ${escapeHtml(format(trigger.value))} mm<br>Umbral: ${escapeHtml(signal.label.toLowerCase())} ≥ ${escapeHtml(format(trigger.threshold))} mm` : ''}`;
+  const trigger = operationalActiveReasons(signal)[0];
+  const description = trigger ? (trigger.kind === 'rain' ? `lluvia ${trigger.windowLabel} = ${format(trigger.value)} mm` : `${trigger.point?.name || 'estación'} = ${format(trigger.value)} m`) : '';
+  const signalText = state.climateMap.operationalSignalsVisible === false ? '' : `<br><strong>Estado operativo: ${escapeHtml(signal.label)}</strong>${trigger ? `<br>Motivo: ${escapeHtml(description)}<br>Umbral: ${escapeHtml(format(trigger.threshold))} ${trigger.kind === 'rain' ? 'mm' : 'm'}` : ''}`;
   return `<strong>${escapeHtml(department)}</strong><br>${escapeHtml(variable.label)}: ${escapeHtml(formatClimateMapValue(status?.[state.climateMap.variable], state.climateMap.variable))}${signalText}`;
 }
 
@@ -3437,12 +3473,7 @@ function climateLegendItems(variableKey) {
 }
 
 function renderClimateDepartmentLegend() {
-  const legend = $('climateMapLegend');
-  if (!legend || state.climateMap.mode !== 'departments') return;
-  const variable = CLIMATE_MAP_VARIABLES[state.climateMap.variable];
-  const hydrometryVisible = ['ina', 'snih', 'salto'].some(source => document.querySelector(`[data-point-source="${source}"]`)?.checked);
-  legend.hidden = false;
-  legend.innerHTML = `<div class="climate-legend-section"><strong>Lluvia departamental · ${escapeHtml(variable.label)}</strong>${climateLegendItems(state.climateMap.variable).map(([color, label]) => `<span class="climate-legend-row"><i class="climate-legend-swatch" style="--legend-color:${color}"></i>${escapeHtml(label)}</span>`).join('')}</div>${hydrometryVisible ? hydrometryLegendMarkup() : ''}`;
+  renderClimatePointLegend();
 }
 
 function updateClimateDepartmentReference() {
@@ -3477,30 +3508,33 @@ function renderClimateDepartmentDetail(status) {
   renderHydrometrySummary(status, state.climateMap.selectedStation);
 }
 
+function operationalActiveReasons(signal) {
+  const rain = signal.rain.reasons || (signal.rain.trigger ? [signal.rain.trigger] : []);
+  const river = signal.river.reasons || (signal.river.trigger ? [signal.river.trigger] : []);
+  return [...rain.map(item => ({ ...item, kind: 'rain' })), ...river.map(item => ({ ...item, kind: 'river' }))]
+    .sort((a, b) => (OPERATIONAL_SIGNAL_LEVELS[b.level]?.rank || 0) - (OPERATIONAL_SIGNAL_LEVELS[a.level]?.rank || 0));
+}
+
 function renderOperationalSignalDetail(status, signal, comparison) {
   const container = $('mapDetailOperationalSignal');
   if (!container) return;
-  const rainTrigger = signal.rain.trigger;
-  const riverTrigger = signal.river.trigger;
-  const nearbyStation = riverTrigger?.point || relevantHydrometryPoints(status?.department || '')[0] || null;
+  const reasons = operationalActiveReasons(signal);
+  const nearbyStation = signal.river.trigger?.point || relevantHydrometryPoints(status?.department || '')[0] || null;
   const nearbyHeight = nearbyStation?.latestHeight || null;
+  const comparableThreshold = [nearbyHeight?.alertLevelM ?? nearbyStation?.alertLevelM, nearbyHeight?.evacuationLevelM ?? nearbyStation?.evacuationLevelM].some(validInaThreshold);
+  const hydrometryState = signal.river.trigger ? (signal.river.trigger.thresholdLabel === 'evacuación' ? 'Evacuación publicada' : 'Alerta publicada') : nearbyStation ? (comparableThreshold ? 'Sin superación de umbral' : 'Umbral no disponible') : 'Sin estación cercana';
   const displayLabel = ({ none: 'Sin señal', attention: 'Atención', warning: 'Alerta', critical: 'Crítico operativo' })[signal.level] || signal.label;
-  const trigger = rainTrigger || riverTrigger;
-  const triggerValue = rainTrigger ? `${format(rainTrigger.value)} mm` : riverTrigger ? `${format(riverTrigger.value)} m` : '—';
-  const triggerThreshold = rainTrigger ? `${format(rainTrigger.threshold)} mm` : riverTrigger ? `${format(riverTrigger.threshold)} m` : '—';
-  const excess = trigger ? (rainTrigger ? `${format(rainTrigger.value - rainTrigger.threshold)} mm` : `${format(riverTrigger.value - riverTrigger.threshold)} m`) : '—';
-  const contextValue = Number.isFinite(comparison?.differenceMm) ? formatClimateSigned(comparison.differenceMm, 'mm') : '—';
-  const contextReading = Number.isFinite(comparison?.differenceMm) ? (comparison.differenceMm > 0 ? 'Por encima de lo habitual' : comparison.differenceMm < 0 ? 'Por debajo de lo habitual' : 'En torno a lo habitual') : 'Sin referencia comparable';
-  const hydrometryState = riverTrigger ? (riverTrigger.thresholdLabel === 'evacuación' ? 'Evacuación publicada' : 'Alerta publicada') : nearbyStation ? 'Sin superación de umbral' : 'Sin estación cercana';
-  const hydrometryThreshold = riverTrigger ? triggerThreshold : nearbyHeight && validInaThreshold(Number(nearbyHeight.alertLevelM ?? nearbyStation.alertLevelM)) ? `${format(Number(nearbyHeight.alertLevelM ?? nearbyStation.alertLevelM))} m` : 'No disponible';
-  const source = rainTrigger ? 'Lluvia diaria observada' : riverTrigger ? (riverTrigger.point.sourceLabel || 'Fuente hidrométrica oficial') : 'Datos diarios observados';
-  const rule = rainTrigger ? `Umbral operativo configurable · ${rainTrigger.windowLabel}` : riverTrigger ? 'Umbral hidrométrico publicado por la fuente' : 'No se superó ningún umbral operativo configurable';
+  const reasonHtml = reason => {
+    const rain = reason.kind === 'rain';
+    const unit = rain ? 'mm' : 'm';
+    const title = rain ? `Lluvia diaria · ${reason.windowLabel}` : `${reason.point?.name || 'Estación'} · ${reason.thresholdLabel}`;
+    const date = rain ? (status?.referenceDateDaily ? formatClimateReferenceDate(status.referenceDateDaily) : 'Sin fecha de corte') : (reason.point?.latestHeight?.date ? `${formatInaDateTime(reason.point.latestHeight.date)} (hora argentina)` : 'Sin fecha');
+    return `<article class="v3-reason" data-level="${escapeHtml(reason.level || signal.level)}"><div class="v3-reason-head"><strong>${escapeHtml(title)}</strong><span>${escapeHtml(OPERATIONAL_SIGNAL_LEVELS[reason.level]?.label || displayLabel)}</span></div><div class="v3-reason-values"><span><small>Observado</small><b>${escapeHtml(format(reason.value))} ${unit}</b></span><span><small>Umbral</small><b>${escapeHtml(format(reason.threshold))} ${unit}</b></span><span><small>Exceso</small><b>+${escapeHtml(format(reason.value - reason.threshold))} ${unit}</b></span></div><div class="v3-observation-date">${rain ? 'Corte' : 'Observación'}: ${escapeHtml(date)}</div>${!rain ? `<div class="v3-observation-date">${escapeHtml(reason.point?.sourceLabel || 'Fuente hidrométrica')}</div>` : ''}</article>`;
+  };
   if (container.dataset) container.dataset.level = signal.level;
-  if (signal.level === 'none') {
-    container.innerHTML = `<div class="operational-status-card"><span class="operational-card-title">Estado operativo</span><strong class="operational-status-chip">${escapeHtml(displayLabel)}</strong><span class="operational-updated">Actualizado ${escapeHtml(formatDailyDatasetUpdatedAt(state.dailyGeneratedAt))}</span><p class="operational-empty">No se superan umbrales operativos con los datos recientes disponibles.</p></div>`;
-    return;
-  }
-  container.innerHTML = `<div class="operational-status-card"><span class="operational-card-title">Estado operativo</span><strong class="operational-status-chip">${escapeHtml(displayLabel)}</strong><span class="operational-updated">Actualizado ${escapeHtml(formatDailyDatasetUpdatedAt(state.dailyGeneratedAt))}</span></div><section class="operational-detail-card operational-primary-card"><h4 class="operational-card-title">¿Por qué se activó?</h4><div class="operational-row"><span class="operational-label">Variable</span><strong class="operational-value">${escapeHtml(rainTrigger ? 'Lluvia diaria' : riverTrigger ? 'Hidrometría' : 'Sin señal')}</strong></div><div class="operational-row"><span class="operational-label">Ventana</span><strong class="operational-value">${escapeHtml(rainTrigger ? rainTrigger.windowLabel : riverTrigger ? riverTrigger.thresholdLabel : '—')}</strong></div><div class="operational-row"><span class="operational-label">Observado</span><strong class="operational-value operational-number">${escapeHtml(triggerValue)}</strong></div><div class="operational-row"><span class="operational-label">Umbral</span><strong class="operational-value operational-number">${escapeHtml(triggerThreshold)}</strong></div><div class="operational-row operational-excess-row"><span class="operational-label">Exceso</span><strong class="operational-value operational-number">${escapeHtml(excess)}</strong></div>${!trigger ? '<p class="operational-empty">No se superan umbrales operativos con los datos recientes disponibles.</p>' : ''}</section><section class="operational-detail-card"><h4 class="operational-card-title">¿Qué acompaña?</h4><div class="operational-row"><span class="operational-label">Estado hidrométrico</span><strong class="operational-value">${escapeHtml(hydrometryState)}</strong></div>${nearbyStation ? `<div class="operational-row"><span class="operational-label">Estación</span><strong class="operational-value">${escapeHtml(nearbyStation.name || 'Estación cercana')}</strong></div><div class="operational-row"><span class="operational-label">Valor actual</span><strong class="operational-value operational-number">${escapeHtml(Number.isFinite(Number(nearbyHeight?.valueM)) ? `${format(Number(nearbyHeight.valueM))} m` : 'Sin dato')}</strong></div><div class="operational-row"><span class="operational-label">Umbral</span><strong class="operational-value">${escapeHtml(hydrometryThreshold)}</strong></div><div class="operational-row"><span class="operational-label">Estado</span><strong class="operational-value">${escapeHtml(nearbyHeight?.status || hydrometryState)}</strong></div>` : '<div class="operational-row"><span class="operational-label">Estación</span><strong class="operational-value">Sin estación cercana relevante</strong></div>'}</section><section class="operational-detail-card"><h4 class="operational-card-title">Contexto histórico</h4><div class="operational-row"><span class="operational-label">Diferencia mensual</span><strong class="operational-value operational-number">${escapeHtml(contextValue)}</strong></div><div class="operational-row"><span class="operational-label">Lectura</span><strong class="operational-value">${escapeHtml(contextReading)}</strong></div></section><section class="operational-detail-card"><h4 class="operational-card-title">Fuente</h4><div class="operational-row"><span class="operational-label">Fuente lluvia</span><strong class="operational-value">${escapeHtml(source)}</strong></div><div class="operational-row"><span class="operational-label">Regla aplicada</span><strong class="operational-value">${escapeHtml(rule)}</strong></div></section><p class="operational-disclaimer">Señal operativa interna. No constituye alerta oficial.${signal.level === 'critical' ? ' Crítico operativo.' : ''}</p>`;
+  const more = reasons.length > 1 ? `<details class="v3-more-reasons"><summary>Ver otros ${reasons.length - 1} motivos activos</summary>${reasons.slice(1).map(reasonHtml).join('')}</details>` : '';
+  const near = nearbyStation ? `<div class="v3-near"><strong>Hidrometría cercana</strong><span>${escapeHtml(nearbyStation.name || 'Estación')} · ${nearbyHeight?.valueM != null && Number.isFinite(Number(nearbyHeight.valueM)) ? `${escapeHtml(format(Number(nearbyHeight.valueM)))} m` : 'Sin dato'}</span><span>${escapeHtml(hydrometryState)} · ${escapeHtml(nearbyHeight?.date ? `${formatInaDateTime(nearbyHeight.date)} (hora argentina)` : 'Sin fecha')}</span></div>` : '<div class="v3-near">Sin estación cercana relevante</div>';
+  container.innerHTML = `<div class="v3-status"><span>Estado operativo</span><strong class="operational-status-chip">${escapeHtml(displayLabel)}</strong></div>${reasons.length ? `<div class="v3-reason-label">MOTIVOS ACTIVOS · ${reasons.length}</div>${reasonHtml(reasons[0])}${more}` : '<p class="operational-empty">Sin señal detectada con los datos disponibles; los datos faltantes no indican ausencia de peligro.</p>'}${near}<p class="operational-disclaimer">Señal operativa interna. No constituye alerta oficial.</p>`;
 }
 
 function departmentForCoordinate(lat, lng) {
@@ -3540,14 +3574,12 @@ function renderHydrometrySummary(status, station = null) {
   const department = status?.department || state.climateMap.selectedDepartment || '';
   const summary = $('climateHydrometrySummaryContent');
   if (!summary) return;
-  if (station?.latestHeight) {
-    const h = station.latestHeight;
-    const thresholds = inaThresholds(station).map(item => `${item.label}: ${format(item.value)} m`).join(' · ');
-    summary.innerHTML = `<strong>${escapeHtml(station.name)}</strong><br>${escapeHtml(station.river || 'Río / curso no informado')} · <b>${escapeHtml(format(h.valueM))} m</b><br><small>Última actualización: ${escapeHtml(formatApiDateTime(h.date))}${h.trend ? ` · Estado: ${escapeHtml(formatInaTrend(h.trend) || h.trend)}` : ''}<br>Fuente: ${escapeHtml(station.sourceLabel || 'INA / SIyAH')}${thresholds ? `<br>${escapeHtml(thresholds)}` : '<br>Umbrales no disponibles'}</small>`;
-    return;
-  }
   const points = relevantHydrometryPoints(department);
-  summary.innerHTML = points.length ? `<div>Estaciones dentro o cercanas: <strong>${points.length}</strong></div><ul>${points.map(point => `<li><button type="button" data-integrated-station="${escapeHtml(point.key)}">${escapeHtml(point.name || 'Estación')}</button>${point.river ? ` · ${escapeHtml(point.river)}` : ''} — ${escapeHtml(Number.isFinite(point.latestHeight?.valueM) ? `${format(point.latestHeight.valueM)} m` : 'Sin dato')} · ${escapeHtml(point.latestHeight?.date ? formatApiDateTime(point.latestHeight.date) : 'Sin fecha')}<br><small>${escapeHtml(point.sourceLabel || PRIMARY_HEIGHT_SOURCE_DETAILS[point.source]?.label || point.source)}</small></li>`).join('')}</ul>` : 'Sin estaciones hidrométricas cercanas para este departamento.';
+  summary.innerHTML = points.length ? `<ul class="v4-stations">${points.map(point => {
+    const h = point.latestHeight || {};
+    const trend = hydrometryTrend(point);
+    return `<li><div><button type="button" data-integrated-station="${escapeHtml(point.key)}">${escapeHtml(point.name || 'Estación')}</button><b>${escapeHtml(Number.isFinite(h.valueM) ? `${format(h.valueM)} m` : 'Sin dato')} ${escapeHtml(trend.symbol)}</b></div><small>${escapeHtml(trend.label)} · ${escapeHtml(h.date ? formatApiDateTime(h.date) : 'Sin fecha')}<br>${escapeHtml(point.sourceLabel || PRIMARY_HEIGHT_SOURCE_DETAILS[point.source]?.label || point.source)} · ${escapeHtml(hydrometryVisualState(point).label)}</small></li>`;
+  }).join('')}</ul>` : 'Sin estaciones hidrométricas cercanas para este departamento.';
   summary.querySelectorAll?.('[data-integrated-station]').forEach(button => button.addEventListener('click', () => {
     const marker = ['ina', 'snih', 'salto'].flatMap(source => state.climateMap.pointLayers.get(source)?.getLayers() || []).find(item => item.__climateStationKey === button.dataset.integratedStation);
     marker?.fire('click');
@@ -3660,13 +3692,17 @@ function renderSelectedPointSummary(detail, action = null) {
     ? [detail.value].filter(Boolean).join('')
     : kind === 'forecast'
       ? [detail.value || detail.status].filter(Boolean).join(' · ')
-      : [detail.value, detail.status].filter(Boolean).join(' · ');
+      : [...new Set([detail.value, detail.status].filter(Boolean))].join(' · ');
   const metadata = kind === 'rain'
     ? [detail.date, `Fuente: ${detail.source}`].filter(Boolean).join(' · ')
     : kind === 'forecast'
       ? [detail.date, `Fuente: ${detail.source}`].filter(Boolean).join(' · ')
       : [location, detail.date, `Fuente: ${detail.source}`].filter(Boolean).join(' · ');
-  content.innerHTML = `<strong class="climate-point-summary-name">${escapeHtml(detail.title || 'Información seleccionada')}</strong><p class="climate-point-summary-reading">${escapeHtml(reading || 'Sin dato')}</p><small class="climate-point-summary-meta">${escapeHtml(metadata || 'Sin dato')}</small>${evolutionAction}${action ? `<button type="button" class="climate-point-action climate-point-summary-action" id="climatePointSummaryAction">${escapeHtml(action.label)}</button>` : ''}`;
+  const isHydrometry = detail.presentationType === 'ina-height' || detail.presentationType === 'station';
+  const alreadyInSummary = isHydrometry && relevantHydrometryPoints(state.climateMap.selectedDepartment || '').some(point => point.name === detail.title && (point.sourceLabel || PRIMARY_HEIGHT_SOURCE_DETAILS[point.source]?.label) === detail.source);
+  content.innerHTML = isHydrometry
+    ? `<strong class="climate-point-summary-name">${escapeHtml(detail.title || 'Estación')}</strong>${alreadyInSummary ? '' : `<p class="climate-point-summary-reading">${escapeHtml(reading || 'Sin dato')}</p><small class="climate-point-summary-meta">${escapeHtml(metadata || 'Sin dato')}</small>`}<small class="climate-point-summary-meta">${escapeHtml(detail.id || 'Sin identificador publicado')}${detail.status ? ` · ${escapeHtml(detail.status)}` : ''}</small>${evolutionAction}${action ? `<button type="button" class="climate-point-action climate-point-summary-action" id="climatePointSummaryAction">${escapeHtml(action.label)}</button>` : ''}`
+    : `<strong class="climate-point-summary-name">${escapeHtml(detail.title || 'Información seleccionada')}</strong><p class="climate-point-summary-reading">${escapeHtml(reading || 'Sin dato')}</p><small class="climate-point-summary-meta">${escapeHtml(metadata || 'Sin dato')}</small>${evolutionAction}${action ? `<button type="button" class="climate-point-action climate-point-summary-action" id="climatePointSummaryAction">${escapeHtml(action.label)}</button>` : ''}`;
   section.hidden = false;
   $('climateHydrometryEvolutionLink')?.addEventListener('click', () => $('inaHydrometryDetailCard')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
   if (action) $('climatePointSummaryAction')?.addEventListener('click', async event => {

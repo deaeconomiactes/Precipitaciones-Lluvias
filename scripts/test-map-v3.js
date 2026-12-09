@@ -1,0 +1,27 @@
+const fs = require('node:fs');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const html = fs.readFileSync('index.html', 'utf8');
+const app = fs.readFileSync('app.js', 'utf8');
+const elements = new Map();
+const context = { document: { addEventListener() {}, getElementById(id) { if (!elements.has(id)) elements.set(id, { dataset: {}, innerHTML: '', textContent: '' }); return elements.get(id); } }, Intl, Date, Map, URLSearchParams, console, setTimeout, clearTimeout };
+vm.createContext(context);
+vm.runInContext(app, context);
+const detail = vm.runInContext(`(() => {
+  relevantHydrometryPoints = () => [];
+  const rain = { level:'attention', value:40, threshold:30, windowLabel:'7 días' };
+  const river = { level:'critical', value:8, threshold:7, thresholdLabel:'evacuación', point:{name:'Río Ejemplo',sourceLabel:'Fuente oficial',latestHeight:{date:'2026-12-08T19:00:00Z'}} };
+  const signal = {level:'critical',label:'Crítico operativo',rain:{trigger:rain,reasons:[rain]},river:{trigger:river,reasons:[river]}};
+  renderOperationalSignalDetail({department:'Capital',referenceDateDaily:'2026-12-08'},signal,{});
+  return document.getElementById('mapDetailOperationalSignal').innerHTML;
+})()`, context);
+assert(detail.indexOf('Río Ejemplo') < detail.indexOf('Lluvia diaria'), 'El motivo más grave debe figurar primero');
+assert(detail.includes('Ver otros 1 motivos activos') && detail.includes('Lluvia diaria'), 'Se conservan los demás motivos');
+assert(detail.includes('08/12/2026') && detail.includes('hora argentina'), 'Se muestra la fecha real de la observación');
+const noThreshold = vm.runInContext("hydrometryVisualState({latestHeight:{valueM:2,status:'normal'}}).label", context);
+assert.equal(noThreshold, 'Sin umbral');
+assert(html.indexOf('id="mapDetailMonthlyDifferencePct"') > html.indexOf('class="climate-map-underlay"'));
+assert(!html.slice(html.indexOf('id="climateDepartmentDetail"'),html.indexOf('id="climatePointDetail"')).includes('mapDetailMonthly'));
+assert(html.includes('class="climate-layers-menu"') && html.includes('id="climateInaToggle"') && html.includes('id="climateSnihToggle"'));
+assert(app.includes('function spreadOverlappingHydrometryMarkers()') && app.includes('iconAnchor: [9 - dx, 9]'));
+console.log('V3: motivos ordenados, umbral ausente, contexto y marcadores independientes verificados.');

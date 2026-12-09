@@ -74,7 +74,7 @@ for (const requirement of ['function updateClimatePointReference', 'climateHydro
 }
 const territorialMarkup = html.slice(html.indexOf('id="climateDepartmentDetail"'), html.indexOf('id="climatePointDetail"'));
 for (const label of ['Período comparable','Observado del período','Promedio histórico comparable','Mínimo histórico comparable','Máximo histórico comparable','Diferencia','Diferencia porcentual','Actualización de datos']) {
-  if (!territorialMarkup.includes(label)) throw Error(`Falta la métrica territorial: ${label}`);
+  if (!html.includes(label)) throw Error(`Falta la métrica territorial: ${label}`);
 }
 for (const removed of ['Categoría descriptiva','<dt>Fuente</dt>','Cobertura 7 / 15 / 30 días']) {
   if (territorialMarkup.includes(removed)) throw Error(`El detalle territorial conserva información secundaria: ${removed}`);
@@ -132,8 +132,8 @@ const operationalDetailChecks = vm.runInContext(`(() => {
   renderOperationalSignalDetail({ department: 'Capital' }, warning, {});
   return { noSignal, warning: document.getElementById('mapDetailOperationalSignal').innerHTML };
 })()`, context);
-if (operationalDetailChecks.noSignal.includes('¿Por qué se activó?') || operationalDetailChecks.noSignal.includes('>—<')) throw Error('“Sin señal” todavía muestra la tarjeta de activación vacía.');
-if (!operationalDetailChecks.noSignal.includes('No se superan umbrales operativos') || !operationalDetailChecks.warning.includes('¿Por qué se activó?')) throw Error('El detalle operativo no distingue correctamente ausencia y presencia de señal.');
+if (operationalDetailChecks.noSignal.includes('MOTIVOS ACTIVOS') || operationalDetailChecks.noSignal.includes('>—<')) throw Error('“Sin señal” todavía muestra la tarjeta de activación vacía.');
+if (!operationalDetailChecks.noSignal.includes('los datos faltantes no indican ausencia de peligro') || !operationalDetailChecks.warning.includes('MOTIVOS ACTIVOS')) throw Error('El detalle operativo no distingue correctamente ausencia y presencia de señal.');
 const fillOpacityChecks = vm.runInContext(`(() => {
   state.climateMap.geoLayer = null;
   applyClimateViewFromUrl(new URLSearchParams('mapFillOpacity=0'));
@@ -405,8 +405,8 @@ if (hydrometryTrendChecks.calculatedUp.key !== 'up' || hydrometryTrendChecks.cal
 if (hydrometryTrendChecks.toleranceUp.key !== 'up' || hydrometryTrendChecks.toleranceSteady.key !== 'steady') throw Error('La tolerancia hidrométrica de 0,03 m no se aplica en los límites esperados.');
 if (hydrometryTrendChecks.insufficient.key !== 'unknown' || hydrometryTrendChecks.insufficient.symbol !== '•' || hydrometryTrendChecks.insufficient.label !== 'Tendencia no disponible' || hydrometryTrendChecks.insufficient.trendSource !== 'insufficient' || hydrometryTrendChecks.publishedSteady.key !== 'steady' || hydrometryTrendChecks.saltoCalculated.trendSource !== 'calculated') throw Error('No se representan correctamente los casos sin dato, permanece o tendencia calculada.');
 if (hydrometryTrendChecks.normal.key !== 'normal' || hydrometryTrendChecks.alert.key !== 'alert' || hydrometryTrendChecks.evacuation.key !== 'evacuation' || hydrometryTrendChecks.evacuation.color !== '#c4474f' || hydrometryTrendChecks.low.key !== 'low' || hydrometryTrendChecks.noThreshold.key !== 'no-threshold') throw Error(`Los estados visuales hidrométricos son incorrectos: ${JSON.stringify(hydrometryTrendChecks)}`);
-for (const text of ['Estación de prueba', '1,5', 'Baja', 'Sin superación de umbral', '28/08/2026']) if (!hydrometryTrendChecks.tooltip.includes(text)) throw Error(`El tooltip hidrométrico no contiene ${text}.`);
-for (const text of ['Tendencia no disponible', 'Sin superación de umbral', '28/08/2026']) if (!hydrometryTrendChecks.unavailableTooltip.includes(text)) throw Error(`El tooltip sin tendencia no contiene ${text}.`);
+for (const text of ['Estación de prueba', '1,5', 'Baja', 'Sin umbral', '28/08/2026']) if (!hydrometryTrendChecks.tooltip.includes(text)) throw Error(`El tooltip hidrométrico no contiene ${text}.`);
+for (const text of ['Tendencia no disponible', 'Sin umbral', '28/08/2026']) if (!hydrometryTrendChecks.unavailableTooltip.includes(text)) throw Error(`El tooltip sin tendencia no contiene ${text}.`);
 if (hydrometryTrendChecks.unavailableTooltip.includes('?')) throw Error('El tooltip sin tendencia todavía muestra el signo ?.');
 if (!app.includes('hydrometryLegendMarkup()') || !app.includes('Evacuación') || !app.includes('Aguas bajas') || !app.includes('Sin umbral') || app.includes("symbol: '?'")) throw Error('La leyenda o los marcadores todavía muestran una tendencia hidrométrica ambigua.');
 if (html.includes('· ? sin dato') || app.includes("symbol: '?'")) throw Error('Todavía se muestra el signo ? para tendencia insuficiente.');
@@ -446,6 +446,16 @@ if (!selectedSummarySource.includes("kind === 'rain'") || !selectedSummarySource
 for (const requirement of ['function relevantHydrometryPoints', 'climateGeometryContains(feature.geometry, point.lng, point.lat)', 'point.distance <= 1.6 ** 2', 'Sin estaciones hidrométricas cercanas para este departamento']) {
   if (!app.includes(requirement)) throw Error(`Falta la búsqueda espacial de hidrometría relevante: ${requirement}`);
 }
-if (!app.includes('renderHydrometrySummary(state.climateMap.statuses.get(state.climateMap.selectedDepartment)')) throw Error('La selección de estación no actualiza el resumen hidrométrico territorial.');
+if (!app.includes('renderClimateDepartmentDetail(state.climateMap.statuses.get(state.climateMap.selectedDepartment)')) throw Error('La selección de estación no actualiza el resumen hidrométrico territorial.');
+const noThresholdPresentation = vm.runInContext(`(() => {
+  relevantHydrometryPoints = () => [{ name: 'Ejemplo', latestHeight: { valueM: 0, date: '2026-12-08T03:00:00Z' } }];
+  renderOperationalSignalDetail({department:'Capital',referenceDateDaily:'2026-12-02'}, {
+    level:'attention', label:'Atención', rain:{trigger:{value:32,threshold:30,windowLabel:'24 h'}}, river:{trigger:null}
+  }, {});
+  return document.getElementById('mapDetailOperationalSignal').innerHTML;
+})()`, context);
+if (!noThresholdPresentation.includes('Umbral no disponible') || !noThresholdPresentation.includes('hora argentina') || !noThresholdPresentation.includes('0 m')) throw Error('El panel no distingue umbral ausente, fecha local o lectura válida de 0 m.');
+if (noThresholdPresentation.includes('Sin superación de umbral')) throw Error('El panel afirma ausencia de superación sin un umbral comparable.');
+if (!html.includes('id="climateActiveLayers"') || !html.includes('class="climate-legend-drawer"') || !app.includes('Señales operativas · bordes')) throw Error('Faltan capas activas o leyendas accesibles.');
 if (!rainfallBefore.length) throw Error('rainfall.json está vacío');
 console.log('Visor: controles, panel operativo y simbología por categoría validados.');

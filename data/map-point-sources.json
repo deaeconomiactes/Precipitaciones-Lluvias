@@ -1,21 +1,21 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-14T02:35:05Z",
+  "generatedAt": "2026-12-15T08:50:37Z",
   "rainObservations": {
     "endpoint": "https://script.google.com/macros/s/AKfycbyWxsaNypgJegUB419DKjF5tXhTRAyY4mT7aH34L3fwUwmGpy_J4ywwwZAsEhJWcEY/exec",
-    "pointCount": 87,
-    "latestDate": "2026-12-13",
+    "pointCount": 89,
+    "latestDate": "2026-12-14",
     "publicCoordinateDecimals": 4,
     "privacyNote": "Solo se publican fecha, departamento, localidad, lluvia y coordenadas aproximadas; no se incluyen identificadores personales.",
     "points": [
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Bella Vista",
         "municipality": "Bella Vista",
-        "rainfallMm": 18.8,
+        "rainfallMm": 2.2,
         "lat": -28.5083,
         "lng": -59.0436,
-        "updatedAt": "2026-12-13T22:41:27.382Z"
+        "updatedAt": "2026-12-14T19:44:58.049Z"
       },
       {
         "date": "2026-11-03",
@@ -54,22 +54,22 @@
         "updatedAt": "2026-08-03T17:31:33.855Z"
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-12-13",
         "department": "Beron de Astrada",
         "municipality": "Berón de Astrada",
-        "rainfallMm": 48.0,
+        "rainfallMm": 234.0,
         "lat": -27.5488,
         "lng": -57.5397,
-        "updatedAt": "2026-12-09T22:47:04.408Z"
+        "updatedAt": "2026-12-14T19:41:42.525Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Capital",
         "municipality": "Capital (Corrientes)",
-        "rainfallMm": 6.0,
+        "rainfallMm": 27.0,
         "lat": -27.4692,
         "lng": -58.8306,
-        "updatedAt": "2026-12-13T22:40:06.716Z"
+        "updatedAt": "2026-12-14T19:43:46.935Z"
       },
       {
         "date": "2026-06-12",
@@ -144,6 +144,15 @@
         "updatedAt": "2026-10-03T20:26:41.254Z"
       },
       {
+        "date": "2026-12-13",
+        "department": "Concepcion",
+        "municipality": "Santa Rosa",
+        "rainfallMm": 6.0,
+        "lat": -28.2631,
+        "lng": -58.1172,
+        "updatedAt": "2026-12-14T03:07:08.577Z"
+      },
+      {
         "date": "2026-10-07",
         "department": "Curuzu Cuatia",
         "municipality": "Cazadores Correntinos",
@@ -156,10 +165,10 @@
         "date": "2026-12-13",
         "department": "Curuzu Cuatia",
         "municipality": "Curuzú Cuatiá",
-        "rainfallMm": 120.0,
+        "rainfallMm": 173.0,
         "lat": -29.7917,
         "lng": -58.0561,
-        "updatedAt": "2026-12-13T22:26:12.308Z"
+        "updatedAt": "2026-12-14T12:35:20.661Z"
       },
       {
         "date": "2026-11-30",
@@ -207,6 +216,15 @@
         "updatedAt": "2026-10-25T15:50:43.241Z"
       },
       {
+        "date": "2026-12-13",
+        "department": "Curuzu Cuatia",
+        "municipality": "San Jaime de la Frontera (INTA) E.R",
+        "rainfallMm": 52.0,
+        "lat": -30.2828,
+        "lng": -58.2511,
+        "updatedAt": "2026-12-14T13:56:47.027Z"
+      },
+      {
         "date": "2026-11-24",
         "department": "Empedrado",
         "municipality": "El Sombrero",
@@ -216,13 +234,13 @@
         "updatedAt": "2026-12-02T12:24:30.545Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Empedrado",
         "municipality": "Empedrado",
-        "rainfallMm": 15.0,
+        "rainfallMm": 32.0,
         "lat": -27.9014,
         "lng": -58.8058,
-        "updatedAt": "2026-12-13T22:23:32.030Z"
+        "updatedAt": "2026-12-14T19:42:46.228Z"
       },
       {
         "date": "2026-08-19",
@@ -234,13 +252,13 @@
         "updatedAt": "2026-08-21T09:54:59.099Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Esquina",
         "municipality": "Esquina",
-        "rainfallMm": 80.0,
+        "rainfallMm": 44.0,
         "lat": -30.0139,
         "lng": -59.5267,
-        "updatedAt": "2026-12-13T22:42:39.259Z"
+        "updatedAt": "2026-12-14T19:45:46.473Z"
       },
       {
         "date": "2026-07-18",
@@ -252,13 +270,13 @@
         "updatedAt": "2026-07-20T10:04:13.838Z"
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-13",
         "department": "Esquina",
         "municipality": "Pueblo Libertador",
-        "rainfallMm": 38.0,
+        "rainfallMm": 49.5,
         "lat": -30.2227,
         "lng": -59.4344,
-        "updatedAt": "2026-12-02T12:28:41.635Z"
+        "updatedAt": "2026-12-14T13:53:51.595Z"
       },
       {
         "date": "2026-12-13",
@@ -288,13 +306,13 @@
         "updatedAt": "2026-09-11T15:06:58.995Z"
       },
       {
-        "date": "2026-11-17",
+        "date": "2026-12-06",
         "department": "General Alvear",
         "municipality": "Alvear (Itaqui - BR)",
-        "rainfallMm": 17.6,
+        "rainfallMm": 2.0,
         "lat": -29.1176,
         "lng": -56.554,
-        "updatedAt": "2026-11-20T10:29:33.678Z"
+        "updatedAt": "2026-12-14T14:05:01.877Z"
       },
       {
         "date": "2026-11-03",
@@ -306,31 +324,31 @@
         "updatedAt": "2026-11-04T12:45:41.806Z"
       },
       {
-        "date": "2026-09-12",
+        "date": "2026-12-13",
         "department": "General Paz",
         "municipality": "Caá Cati - Soc.Rural -",
-        "rainfallMm": 6.6,
+        "rainfallMm": 31.2,
         "lat": -27.7664,
         "lng": -57.6378,
-        "updatedAt": "2026-10-08T14:31:09.040Z"
+        "updatedAt": "2026-12-14T13:33:37.610Z"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-12-13",
         "department": "General Paz",
         "municipality": "Itá Ibaté",
-        "rainfallMm": 35.6,
+        "rainfallMm": 7.6,
         "lat": -27.4265,
         "lng": -57.3361,
-        "updatedAt": "2026-12-02T13:42:07.963Z"
+        "updatedAt": "2026-12-14T13:28:12.766Z"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-14",
         "department": "General Paz",
         "municipality": "Palmar Grande",
-        "rainfallMm": 12.0,
+        "rainfallMm": 84.0,
         "lat": -27.8767,
         "lng": -57.7411,
-        "updatedAt": "2026-12-13T22:08:28.826Z"
+        "updatedAt": "2026-12-14T20:13:07.879Z"
       },
       {
         "date": "2026-10-11",
@@ -342,13 +360,13 @@
         "updatedAt": "2026-10-12T16:31:18.023Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Goya",
         "municipality": "Goya",
-        "rainfallMm": 21.0,
+        "rainfallMm": 82.0,
         "lat": -29.1442,
         "lng": -59.2635,
-        "updatedAt": "2026-12-13T22:45:20.424Z"
+        "updatedAt": "2026-12-14T19:47:53.264Z"
       },
       {
         "date": "2026-08-19",
@@ -378,40 +396,40 @@
         "updatedAt": "2026-08-18T14:01:59.911Z"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-12-13",
         "department": "Itati",
         "municipality": "La Palmira",
-        "rainfallMm": 11.6,
+        "rainfallMm": 3.8,
         "lat": -27.3223,
         "lng": -58.0398,
-        "updatedAt": "2026-12-02T13:41:23.961Z"
+        "updatedAt": "2026-12-14T13:25:51.419Z"
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-12-13",
         "department": "Itati",
         "municipality": "Ramada Paso",
-        "rainfallMm": 110.0,
+        "rainfallMm": 210.0,
         "lat": -27.3644,
         "lng": -58.3189,
-        "updatedAt": "2026-12-09T22:47:40.840Z"
+        "updatedAt": "2026-12-14T19:42:22.802Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Ituzaingo",
         "municipality": "Ituzaingó",
-        "rainfallMm": 71.0,
+        "rainfallMm": 165.0,
         "lat": -27.5808,
         "lng": -56.6853,
-        "updatedAt": "2026-12-13T22:44:48.368Z"
+        "updatedAt": "2026-12-14T19:47:32.934Z"
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-12-13",
         "department": "Lavalle",
         "municipality": "Aº Batel - Paso Cerrito",
-        "rainfallMm": 1.0,
+        "rainfallMm": 12.0,
         "lat": -29.0311,
         "lng": -58.7883,
-        "updatedAt": "2026-11-20T10:58:32.159Z"
+        "updatedAt": "2026-12-14T13:50:36.588Z"
       },
       {
         "date": "2025-09-01",
@@ -423,40 +441,40 @@
         "updatedAt": ""
       },
       {
-        "date": "2026-10-22",
+        "date": "2026-12-10",
         "department": "Lavalle",
         "municipality": "Santa Lucía",
-        "rainfallMm": 1.0,
+        "rainfallMm": 6.75,
         "lat": -28.9875,
         "lng": -59.1025,
-        "updatedAt": "2026-10-25T16:01:26.375Z"
+        "updatedAt": "2026-12-14T13:52:06.387Z"
       },
       {
         "date": "2026-12-13",
         "department": "Mburucuya",
         "municipality": "Mburucuyá",
-        "rainfallMm": 30.0,
+        "rainfallMm": 175.0,
         "lat": -28.0478,
         "lng": -58.2283,
-        "updatedAt": "2026-12-13T22:28:35.794Z"
+        "updatedAt": "2026-12-14T12:40:12.334Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Mercedes",
         "municipality": "Mercedes",
-        "rainfallMm": 5.0,
+        "rainfallMm": 92.0,
         "lat": -29.1842,
         "lng": -58.0753,
-        "updatedAt": "2026-12-13T22:40:59.852Z"
+        "updatedAt": "2026-12-14T19:44:34.139Z"
       },
       {
-        "date": "2026-11-18",
+        "date": "2026-12-09",
         "department": "Mercedes",
         "municipality": "Miriñay - San Roquito",
-        "rainfallMm": 1.5,
+        "rainfallMm": 9.0,
         "lat": -29.2969,
         "lng": -57.5656,
-        "updatedAt": "2026-11-20T10:57:30.000Z"
+        "updatedAt": "2026-12-14T13:48:52.308Z"
       },
       {
         "date": "2026-12-12",
@@ -477,13 +495,13 @@
         "updatedAt": "2026-08-21T10:19:39.370Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Monte Caseros",
         "municipality": "Monte Caseros",
-        "rainfallMm": 70.0,
+        "rainfallMm": 108.0,
         "lat": -30.2526,
         "lng": -57.6369,
-        "updatedAt": "2026-12-13T22:40:33.403Z"
+        "updatedAt": "2026-12-14T19:44:07.724Z"
       },
       {
         "date": "2026-07-18",
@@ -504,13 +522,13 @@
         "updatedAt": "2026-10-08T21:26:36.657Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Paso de los Libres",
         "municipality": "Paso de los Libres",
-        "rainfallMm": 65.0,
+        "rainfallMm": 76.0,
         "lat": -29.7122,
         "lng": -57.0869,
-        "updatedAt": "2026-12-13T22:39:43.358Z"
+        "updatedAt": "2026-12-14T19:43:28.257Z"
       },
       {
         "date": "2026-09-11",
@@ -522,31 +540,31 @@
         "updatedAt": "2026-09-11T14:59:33.809Z"
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-12-13",
         "department": "Saladas",
         "municipality": "Saladas",
-        "rainfallMm": 70.0,
+        "rainfallMm": 132.0,
         "lat": -28.2536,
         "lng": -58.6256,
-        "updatedAt": "2026-12-09T22:43:54.336Z"
+        "updatedAt": "2026-12-14T19:40:23.460Z"
       },
       {
-        "date": "2026-11-03",
+        "date": "2026-12-13",
         "department": "Saladas",
         "municipality": "San Lorenzo",
-        "rainfallMm": 80.1,
+        "rainfallMm": 150.0,
         "lat": -28.1347,
         "lng": -58.7667,
-        "updatedAt": "2026-11-04T12:39:50.971Z"
+        "updatedAt": "2026-12-14T12:42:26.101Z"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-13",
         "department": "San Cosme",
         "municipality": "Paso de la Patria",
-        "rainfallMm": 3.6,
+        "rainfallMm": 180.9,
         "lat": -27.3175,
         "lng": -58.5747,
-        "updatedAt": "2026-12-02T13:36:02.501Z"
+        "updatedAt": "2026-12-14T12:48:09.299Z"
       },
       {
         "date": "2026-12-08",
@@ -567,13 +585,13 @@
         "updatedAt": ""
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-12-13",
         "department": "San Martin",
         "municipality": "Aguapey - La Sirena",
-        "rainfallMm": 3.75,
+        "rainfallMm": 7.25,
         "lat": -28.4167,
         "lng": -56.5422,
-        "updatedAt": "2026-11-20T10:53:13.661Z"
+        "updatedAt": "2026-12-14T13:44:39.832Z"
       },
       {
         "date": "2026-10-23",
@@ -603,22 +621,22 @@
         "updatedAt": "2026-11-20T10:51:02.041Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "San Martin",
         "municipality": "La Cruz",
-        "rainfallMm": 30.9,
+        "rainfallMm": 22.6,
         "lat": -29.1744,
         "lng": -56.6433,
-        "updatedAt": "2026-12-13T22:44:26.809Z"
+        "updatedAt": "2026-12-14T19:47:06.989Z"
       },
       {
-        "date": "2026-11-02",
+        "date": "2026-12-13",
         "department": "San Martin",
         "municipality": "Laguna Iberá - Carlos Pellegrini",
-        "rainfallMm": 1.5,
+        "rainfallMm": 11.0,
         "lat": -28.5381,
         "lng": -57.1869,
-        "updatedAt": "2026-11-04T14:48:28.189Z"
+        "updatedAt": "2026-12-14T13:47:24.271Z"
       },
       {
         "date": "2026-09-11",
@@ -630,13 +648,13 @@
         "updatedAt": "2026-09-11T14:58:45.149Z"
       },
       {
-        "date": "2026-12-02",
+        "date": "2026-12-13",
         "department": "San Martin",
         "municipality": "Yapeyu (Sao Marcos - BR)",
-        "rainfallMm": 87.6,
+        "rainfallMm": 60.8,
         "lat": -29.5123,
         "lng": -56.8478,
-        "updatedAt": "2026-12-02T13:32:29.147Z"
+        "updatedAt": "2026-12-14T14:06:37.855Z"
       },
       {
         "date": "2026-05-24",
@@ -657,49 +675,49 @@
         "updatedAt": "2026-08-18T15:52:57.310Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "San Miguel",
         "municipality": "San Miguel",
-        "rainfallMm": 150.0,
+        "rainfallMm": 138.0,
         "lat": -27.9861,
         "lng": -57.5894,
-        "updatedAt": "2026-12-13T22:43:18.779Z"
+        "updatedAt": "2026-12-14T19:46:14.577Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "San Roque",
         "municipality": "Chavarría",
-        "rainfallMm": 7.0,
+        "rainfallMm": 17.0,
         "lat": -28.9567,
         "lng": -58.5744,
-        "updatedAt": "2026-12-13T22:43:48.780Z"
+        "updatedAt": "2026-12-14T19:46:39.484Z"
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-12-13",
         "department": "San Roque",
         "municipality": "San Roque",
-        "rainfallMm": 95.0,
+        "rainfallMm": 33.0,
         "lat": -28.5744,
         "lng": -58.7089,
-        "updatedAt": "2026-12-09T22:45:04.571Z"
+        "updatedAt": "2026-12-14T12:41:07.938Z"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-12-13",
         "department": "Santo Tome",
         "municipality": "Garruchos",
-        "rainfallMm": 1.0,
+        "rainfallMm": 15.25,
         "lat": -28.1819,
         "lng": -55.6456,
-        "updatedAt": "2026-12-02T13:44:51.068Z"
+        "updatedAt": "2026-12-14T13:39:24.778Z"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "department": "Santo Tome",
         "municipality": "Gobernador Virasoro",
-        "rainfallMm": 165.6,
+        "rainfallMm": 107.4,
         "lat": -28.0494,
         "lng": -56.0219,
-        "updatedAt": "2026-12-13T22:42:13.316Z"
+        "updatedAt": "2026-12-14T19:45:24.440Z"
       },
       {
         "date": "2026-10-21",
@@ -711,22 +729,22 @@
         "updatedAt": "2026-10-22T10:13:43.272Z"
       },
       {
-        "date": "2026-09-12",
+        "date": "2026-12-13",
         "department": "Santo Tome",
         "municipality": "Portal Galarza Ibera",
-        "rainfallMm": 24.8,
+        "rainfallMm": 29.4,
         "lat": -28.0981,
         "lng": -56.6936,
-        "updatedAt": "2026-10-08T14:02:28.194Z"
+        "updatedAt": "2026-12-14T13:37:19.444Z"
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-13",
         "department": "Santo Tome",
         "municipality": "Santo Tomé",
-        "rainfallMm": 42.3,
+        "rainfallMm": 142.8,
         "lat": -28.5492,
         "lng": -56.0428,
-        "updatedAt": "2026-12-02T13:38:51.400Z"
+        "updatedAt": "2026-12-14T14:00:35.678Z"
       },
       {
         "date": "2026-10-03",
@@ -765,22 +783,22 @@
         "updatedAt": "2026-09-11T15:07:42.046Z"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-12-13",
         "department": "Santo Tome",
         "municipality": "Santo Tomé – Corrientes INA-",
-        "rainfallMm": 4.4,
+        "rainfallMm": 5.4,
         "lat": -28.5728,
         "lng": -56.0336,
-        "updatedAt": "2026-12-02T13:44:07.039Z"
+        "updatedAt": "2026-12-14T13:42:43.997Z"
       },
       {
         "date": "2026-12-13",
         "department": "Sauce",
         "municipality": "Sauce",
-        "rainfallMm": 120.0,
+        "rainfallMm": 198.0,
         "lat": -30.0736,
         "lng": -58.7731,
-        "updatedAt": "2026-12-13T22:27:46.276Z"
+        "updatedAt": "2026-12-14T12:39:23.456Z"
       },
       {
         "date": "2026-08-19",
@@ -808,26 +826,18 @@
         "name": "Alvear",
         "lat": -29.1,
         "lng": -56.55,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 4.2,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 4.26,
         "previousValueM": 4.2,
-        "trend": "permanece",
+        "trend": "crece",
         "status": "normal",
-        "condition": "permanece:n",
+        "condition": "crece:n",
         "seriesId": 69,
         "river": "URUGUAY",
         "alertLevelM": 9.5,
         "evacuationLevelM": 11.0,
         "lowWaterLevelM": 0.8899999856948853,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.45
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            5.2
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             4.8
@@ -847,6 +857,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             4.2
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            4.26
           ]
         ]
       },
@@ -856,20 +870,16 @@
         "lng": -59.32444444,
         "date": "2026-12-08T19:00:00Z",
         "valueM": 2.43,
-        "previousValueM": 2.24,
-        "trend": "crece",
+        "previousValueM": null,
+        "trend": "baja",
         "status": "",
-        "condition": "crece:x",
+        "condition": "baja:x",
         "seriesId": 9200,
         "river": null,
         "alertLevelM": null,
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-07T11:00:00.000Z",
-            2.24
-          ],
           [
             "2026-12-08T11:00:00.000Z",
             2.56
@@ -888,9 +898,9 @@
         "name": "Aº Batel - Paso Cerrito",
         "lat": -29.03111111,
         "lng": -58.78833333,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 1.93,
-        "previousValueM": 1.82,
+        "date": "2026-12-15T07:00:00Z",
+        "valueM": 2.04,
+        "previousValueM": 1.9,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -900,38 +910,6 @@
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T19:00:00.000Z",
-            1.87
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            1.86
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            1.85
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            1.83
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            1.83
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            1.82
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            1.81
-          ],
-          [
-            "2026-12-12T23:00:00.000Z",
-            1.79
-          ],
           [
             "2026-12-13T03:00:00.000Z",
             1.78
@@ -955,6 +933,38 @@
           [
             "2026-12-13T23:00:00.000Z",
             1.93
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            1.98
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            2.02
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            2.04
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            2.05
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            2.06
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            2.05
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            2.05
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            2.04
           ]
         ]
       },
@@ -962,9 +972,9 @@
         "name": "Aº Mocoretá - RN Nº 14",
         "lat": -30.6275,
         "lng": -57.98277778,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 1.64,
-        "previousValueM": 1.52,
+        "date": "2026-12-15T07:00:00Z",
+        "valueM": 2.28,
+        "previousValueM": 1.72,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -974,38 +984,6 @@
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T15:00:00.000Z",
-            1.52
-          ],
-          [
-            "2026-12-11T19:00:00.000Z",
-            1.52
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            1.52
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            1.52
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            1.52
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            1.52
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            1.52
-          ],
-          [
-            "2026-12-12T23:00:00.000Z",
-            1.52
-          ],
           [
             "2026-12-13T03:00:00.000Z",
             1.52
@@ -1029,6 +1007,38 @@
           [
             "2026-12-13T23:00:00.000Z",
             1.64
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            1.96
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            2.14
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            2.24
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            2.28
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            2.29
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            2.29
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            2.28
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            2.28
           ]
         ]
       },
@@ -1036,12 +1046,12 @@
         "name": "Aº Riachuelo - RP Nº5",
         "lat": -27.51055556,
         "lng": -58.56972222,
-        "date": "2026-12-14T01:00:00Z",
-        "valueM": 2.52,
-        "previousValueM": 2.63,
-        "trend": "baja",
+        "date": "2026-12-15T08:00:00Z",
+        "valueM": 2.92,
+        "previousValueM": 2.53,
+        "trend": "crece",
         "status": "",
-        "condition": "baja:x",
+        "condition": "crece:x",
         "seriesId": 9551,
         "river": null,
         "alertLevelM": null,
@@ -1049,60 +1059,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T12:00:00.000Z",
-            2.55
+            "2026-12-14T19:00:00.000Z",
+            2.78
           ],
           [
-            "2026-12-13T13:00:00.000Z",
-            2.54
+            "2026-12-14T20:00:00.000Z",
+            2.8
           ],
           [
-            "2026-12-13T14:00:00.000Z",
-            2.54
+            "2026-12-14T21:00:00.000Z",
+            2.81
           ],
           [
-            "2026-12-13T15:00:00.000Z",
-            2.54
+            "2026-12-14T22:00:00.000Z",
+            2.83
           ],
           [
-            "2026-12-13T16:00:00.000Z",
-            2.53
+            "2026-12-14T23:00:00.000Z",
+            2.84
           ],
           [
-            "2026-12-13T17:00:00.000Z",
-            2.53
+            "2026-12-15T00:00:00.000Z",
+            2.85
           ],
           [
-            "2026-12-13T18:00:00.000Z",
-            2.53
+            "2026-12-15T01:00:00.000Z",
+            2.86
           ],
           [
-            "2026-12-13T19:00:00.000Z",
-            2.53
+            "2026-12-15T02:00:00.000Z",
+            2.87
           ],
           [
-            "2026-12-13T20:00:00.000Z",
-            2.52
+            "2026-12-15T03:00:00.000Z",
+            2.88
           ],
           [
-            "2026-12-13T21:00:00.000Z",
-            2.53
+            "2026-12-15T04:00:00.000Z",
+            2.89
           ],
           [
-            "2026-12-13T22:00:00.000Z",
-            2.53
+            "2026-12-15T05:00:00.000Z",
+            2.89
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            2.52
+            "2026-12-15T06:00:00.000Z",
+            2.9
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            2.51
+            "2026-12-15T07:00:00.000Z",
+            2.91
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            2.52
+            "2026-12-15T08:00:00.000Z",
+            2.92
           ]
         ]
       },
@@ -1110,9 +1120,9 @@
         "name": "Bella Vista",
         "lat": -28.51840072,
         "lng": -59.05931723,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 5.87,
-        "previousValueM": 5.85,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 5.91,
+        "previousValueM": 5.87,
         "trend": "crece",
         "status": "normal",
         "condition": "crece:n",
@@ -1122,14 +1132,6 @@
         "evacuationLevelM": 6.400000095367432,
         "lowWaterLevelM": 3.0,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.97
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            5.97
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             5.97
@@ -1149,6 +1151,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             5.87
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            5.91
           ]
         ]
       },
@@ -1156,26 +1162,18 @@
         "name": "Bompland",
         "lat": -29.872652,
         "lng": -57.332887,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 3.3,
-        "previousValueM": 3.42,
-        "trend": "baja",
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 3.5,
+        "previousValueM": 3.3,
+        "trend": "crece",
         "status": "normal",
-        "condition": "baja:n",
+        "condition": "crece:n",
         "seriesId": 73,
         "river": "URUGUAY",
         "alertLevelM": 7.900000095367432,
         "evacuationLevelM": 10.800000190734863,
         "lowWaterLevelM": 0.0,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            4.91
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            4.28
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             3.97
@@ -1195,6 +1193,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             3.3
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            3.5
           ]
         ]
       },
@@ -1202,9 +1204,9 @@
         "name": "Corriente - Paso Lucero",
         "lat": -28.995,
         "lng": -58.55833333,
-        "date": "2026-12-14T02:00:00Z",
-        "valueM": 3.51,
-        "previousValueM": 3.44,
+        "date": "2026-12-15T08:00:00Z",
+        "valueM": 3.65,
+        "previousValueM": 3.47,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -1215,60 +1217,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T13:00:00.000Z",
-            3.44
+            "2026-12-14T19:00:00.000Z",
+            3.59
           ],
           [
-            "2026-12-13T14:00:00.000Z",
-            3.44
+            "2026-12-14T20:00:00.000Z",
+            3.6
           ],
           [
-            "2026-12-13T15:00:00.000Z",
-            3.44
+            "2026-12-14T21:00:00.000Z",
+            3.6
           ],
           [
-            "2026-12-13T16:00:00.000Z",
-            3.45
+            "2026-12-14T22:00:00.000Z",
+            3.6
           ],
           [
-            "2026-12-13T17:00:00.000Z",
-            3.45
+            "2026-12-14T23:00:00.000Z",
+            3.61
           ],
           [
-            "2026-12-13T18:00:00.000Z",
-            3.45
+            "2026-12-15T00:00:00.000Z",
+            3.61
           ],
           [
-            "2026-12-13T19:00:00.000Z",
-            3.45
+            "2026-12-15T01:00:00.000Z",
+            3.62
           ],
           [
-            "2026-12-13T20:00:00.000Z",
-            3.46
+            "2026-12-15T02:00:00.000Z",
+            3.62
           ],
           [
-            "2026-12-13T21:00:00.000Z",
-            3.48
+            "2026-12-15T03:00:00.000Z",
+            3.63
           ],
           [
-            "2026-12-13T22:00:00.000Z",
-            3.48
+            "2026-12-15T04:00:00.000Z",
+            3.63
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            3.49
+            "2026-12-15T05:00:00.000Z",
+            3.64
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            3.5
+            "2026-12-15T06:00:00.000Z",
+            3.64
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            3.5
+            "2026-12-15T07:00:00.000Z",
+            3.64
           ],
           [
-            "2026-12-14T02:00:00.000Z",
-            3.51
+            "2026-12-15T08:00:00.000Z",
+            3.65
           ]
         ]
       },
@@ -1276,9 +1278,9 @@
         "name": "Corrientes",
         "lat": -27.46364349,
         "lng": -58.8388696,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 6.19,
-        "previousValueM": 6.12,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 6.29,
+        "previousValueM": 6.19,
         "trend": "crece",
         "status": "normal",
         "condition": "crece:n",
@@ -1288,14 +1290,6 @@
         "evacuationLevelM": 7.0,
         "lowWaterLevelM": 1.8300000429153442,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            6.27
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            6.18
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             6.11
@@ -1315,6 +1309,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             6.19
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            6.29
           ]
         ]
       },
@@ -1322,9 +1320,9 @@
         "name": "Corrientes - Los Laureles",
         "lat": -29.75722222,
         "lng": -59.21722222,
-        "date": "2026-12-13T19:00:00Z",
-        "valueM": 2.89,
-        "previousValueM": 2.85,
+        "date": "2026-12-14T23:00:00Z",
+        "valueM": 2.96,
+        "previousValueM": 2.87,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -1334,34 +1332,6 @@
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T15:00:00.000Z",
-            2.84
-          ],
-          [
-            "2026-12-11T19:00:00.000Z",
-            2.85
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            2.85
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            2.85
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            2.85
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            2.85
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            2.85
-          ],
           [
             "2026-12-12T19:00:00.000Z",
             2.84
@@ -1389,6 +1359,34 @@
           [
             "2026-12-13T19:00:00.000Z",
             2.89
+          ],
+          [
+            "2026-12-13T23:00:00.000Z",
+            2.89
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            2.9
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            2.9
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            2.92
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            2.93
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            2.94
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            2.96
           ]
         ]
       },
@@ -1396,26 +1394,18 @@
         "name": "Empedrado",
         "lat": -27.95412346,
         "lng": -58.81852419,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 5.47,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 5.5,
         "previousValueM": 5.47,
-        "trend": "permanece",
+        "trend": "crece",
         "status": "normal",
-        "condition": "permanece:n",
+        "condition": "crece:n",
         "seriesId": 21,
         "river": "PARANAINF",
         "alertLevelM": 6.5,
         "evacuationLevelM": 6.699999809265137,
         "lowWaterLevelM": 2.799999952316284,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.65
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            5.57
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             5.55
@@ -1435,6 +1425,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             5.47
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            5.5
           ]
         ]
       },
@@ -1442,26 +1436,18 @@
         "name": "Esquina",
         "lat": -30.01924089,
         "lng": -59.53663483,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 5.14,
-        "previousValueM": 5.15,
-        "trend": "baja",
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 5.23,
+        "previousValueM": 5.14,
+        "trend": "crece",
         "status": "alerta",
-        "condition": "baja:a",
+        "condition": "crece:a",
         "seriesId": 25,
         "river": "PARANAINF",
         "alertLevelM": 5.0,
         "evacuationLevelM": 5.400000095367432,
         "lowWaterLevelM": 2.200000047683716,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.15
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            5.17
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             5.17
@@ -1481,6 +1467,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             5.14
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            5.23
           ]
         ]
       },
@@ -1488,26 +1478,18 @@
         "name": "Garruchos",
         "lat": -28.18333333,
         "lng": -55.65,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 3.0,
-        "previousValueM": 3.16,
-        "trend": "baja",
+        "date": "2026-12-14T15:00:00Z",
+        "valueM": 4.9,
+        "previousValueM": 3.0,
+        "trend": "crece",
         "status": "normal",
-        "condition": "baja:n",
+        "condition": "crece:n",
         "seriesId": 67,
         "river": "URUGUAY",
         "alertLevelM": 12.0,
         "evacuationLevelM": 14.0,
         "lowWaterLevelM": 0.029999999329447746,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            4.14
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            3.9
-          ],
           [
             "2026-12-08T15:00:00.000Z",
             3.88
@@ -1531,6 +1513,14 @@
           [
             "2026-12-13T03:00:00.000Z",
             3.0
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            3.39
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            4.9
           ]
         ]
       },
@@ -1538,9 +1528,9 @@
         "name": "Goya",
         "lat": -29.14376844,
         "lng": -59.27303952,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 5.48,
-        "previousValueM": 5.47,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 5.5,
+        "previousValueM": 5.48,
         "trend": "crece",
         "status": "alerta",
         "condition": "crece:a",
@@ -1550,14 +1540,6 @@
         "evacuationLevelM": 5.699999809265137,
         "lowWaterLevelM": 2.2300000190734863,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.55
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            5.54
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             5.52
@@ -1577,6 +1559,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             5.48
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            5.5
           ]
         ]
       },
@@ -1584,9 +1570,9 @@
         "name": "Itá Ibaté",
         "lat": -27.42336098,
         "lng": -57.33326783,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 5.2,
-        "previousValueM": 5.05,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 5.45,
+        "previousValueM": 5.2,
         "trend": "crece",
         "status": "normal",
         "condition": "crece:n",
@@ -1596,14 +1582,6 @@
         "evacuationLevelM": 7.5,
         "lowWaterLevelM": 1.340000033378601,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            4.75
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            4.75
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             4.75
@@ -1623,6 +1601,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             5.2
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            5.45
           ]
         ]
       },
@@ -1630,9 +1612,9 @@
         "name": "Itatí",
         "lat": -27.26677773,
         "lng": -58.24407387,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 6.44,
-        "previousValueM": 6.34,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 6.52,
+        "previousValueM": 6.44,
         "trend": "crece",
         "status": "normal",
         "condition": "crece:n",
@@ -1642,14 +1624,6 @@
         "evacuationLevelM": 7.5,
         "lowWaterLevelM": 2.700000047683716,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            6.48
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            6.22
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             6.2
@@ -1669,6 +1643,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             6.44
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            6.52
           ]
         ]
       },
@@ -1676,26 +1654,18 @@
         "name": "Ituzaingó",
         "lat": -27.58333333,
         "lng": -56.7,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 3.23,
-        "previousValueM": 3.0,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 3.52,
+        "previousValueM": 3.23,
         "trend": "crece",
-        "status": "normal",
-        "condition": "crece:n",
+        "status": "alerta",
+        "condition": "crece:a",
         "seriesId": 15,
         "river": "PARANAMED",
         "alertLevelM": 3.5,
         "evacuationLevelM": 4.0,
         "lowWaterLevelM": 0.8100000023841858,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            2.4
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            2.42
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             2.45
@@ -1715,6 +1685,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             3.23
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            3.52
           ]
         ]
       },
@@ -1722,7 +1696,7 @@
         "name": "La Cruz",
         "lat": -29.18062,
         "lng": -56.633977,
-        "date": "2026-12-13T03:00:00Z",
+        "date": "2026-12-14T03:00:00Z",
         "valueM": 4.2,
         "previousValueM": 4.2,
         "trend": "permanece",
@@ -1734,14 +1708,6 @@
         "evacuationLevelM": 11.5,
         "lowWaterLevelM": 0.25999999046325684,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.54
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            5.1
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             4.78
@@ -1761,6 +1727,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             4.2
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            4.2
           ]
         ]
       },
@@ -1768,9 +1738,9 @@
         "name": "Miriñay - Paso Ledesma",
         "lat": -29.84583333,
         "lng": -57.675,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 4.11,
-        "previousValueM": 2.53,
+        "date": "2026-12-15T07:00:00Z",
+        "valueM": 5.1,
+        "previousValueM": 3.94,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -1780,38 +1750,6 @@
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T19:00:00.000Z",
-            2.48
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            2.49
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            2.5
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            2.51
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            2.52
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            2.54
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            2.54
-          ],
-          [
-            "2026-12-12T23:00:00.000Z",
-            2.55
-          ],
           [
             "2026-12-13T03:00:00.000Z",
             2.84
@@ -1835,6 +1773,38 @@
           [
             "2026-12-13T23:00:00.000Z",
             4.11
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            4.62
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            4.8
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            4.92
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            4.99
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            5.06
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            5.08
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            5.1
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            5.1
           ]
         ]
       },
@@ -1842,9 +1812,9 @@
         "name": "Miriñay - Paso Mesa",
         "lat": -28.91666667,
         "lng": -57.23638889,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 2.57,
-        "previousValueM": 2.54,
+        "date": "2026-12-15T07:00:00Z",
+        "valueM": 2.64,
+        "previousValueM": 2.56,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -1854,38 +1824,6 @@
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T19:00:00.000Z",
-            2.54
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            2.55
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            2.55
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            2.55
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            2.54
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            2.54
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            2.53
-          ],
-          [
-            "2026-12-12T23:00:00.000Z",
-            2.54
-          ],
           [
             "2026-12-13T03:00:00.000Z",
             2.54
@@ -1909,6 +1847,38 @@
           [
             "2026-12-13T23:00:00.000Z",
             2.57
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            2.59
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            2.6
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            2.61
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            2.62
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            2.62
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            2.63
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            2.64
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            2.64
           ]
         ]
       },
@@ -1916,9 +1886,9 @@
         "name": "Miriñay - San Roquito",
         "lat": -29.29694444,
         "lng": -57.56555556,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 3.82,
-        "previousValueM": 3.57,
+        "date": "2026-12-15T07:00:00Z",
+        "valueM": 4.99,
+        "previousValueM": 3.8,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -1928,38 +1898,6 @@
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T19:00:00.000Z",
-            3.64
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            3.67
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            3.68
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            3.66
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            3.62
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            3.54
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            3.46
-          ],
-          [
-            "2026-12-12T23:00:00.000Z",
-            3.46
-          ],
           [
             "2026-12-13T03:00:00.000Z",
             3.49
@@ -1983,6 +1921,38 @@
           [
             "2026-12-13T23:00:00.000Z",
             3.82
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            4.14
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            4.43
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            4.68
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            4.81
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            4.82
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            4.88
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            4.95
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            4.99
           ]
         ]
       },
@@ -1990,9 +1960,9 @@
         "name": "Mocoretá",
         "lat": -30.715682,
         "lng": -57.81776,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 7.56,
-        "previousValueM": 7.76,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 7.34,
+        "previousValueM": 7.56,
         "trend": "baja",
         "status": "normal",
         "condition": "baja:n",
@@ -2002,14 +1972,6 @@
         "evacuationLevelM": 12.0,
         "lowWaterLevelM": 5.239999771118164,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            9.12
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            8.98
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             8.75
@@ -2029,6 +1991,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             7.56
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            7.34
           ]
         ]
       },
@@ -2036,9 +2002,9 @@
         "name": "Mocoretá - RN Nº 127",
         "lat": -30.10833333,
         "lng": -58.05888889,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 3.87,
-        "previousValueM": 2.33,
+        "date": "2026-12-15T07:00:00Z",
+        "valueM": 4.78,
+        "previousValueM": 3.73,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -2048,38 +2014,6 @@
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T19:00:00.000Z",
-            2.2
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            2.24
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            2.27
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            2.3
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            2.33
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            2.35
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            2.36
-          ],
-          [
-            "2026-12-12T23:00:00.000Z",
-            2.37
-          ],
           [
             "2026-12-13T03:00:00.000Z",
             2.61
@@ -2103,6 +2037,38 @@
           [
             "2026-12-13T23:00:00.000Z",
             3.87
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            4.08
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            4.19
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            4.4
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            4.71
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            4.83
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            4.82
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            4.79
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            4.78
           ]
         ]
       },
@@ -2110,26 +2076,18 @@
         "name": "Monte Caseros",
         "lat": -30.25,
         "lng": -57.63333333,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 2.62,
-        "previousValueM": 2.92,
-        "trend": "baja",
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 3.12,
+        "previousValueM": 2.62,
+        "trend": "crece",
         "status": "normal",
-        "condition": "baja:n",
+        "condition": "crece:n",
         "seriesId": 74,
         "river": "URUGUAY",
         "alertLevelM": 7.5,
         "evacuationLevelM": 8.5,
         "lowWaterLevelM": 0.800000011920929,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            4.4
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            3.77
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             3.48
@@ -2149,6 +2107,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             2.62
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            3.12
           ]
         ]
       },
@@ -2156,9 +2118,9 @@
         "name": "Paraná - Bella Vista",
         "lat": -28.50527778,
         "lng": -59.04972222,
-        "date": "2026-12-14T02:00:00Z",
-        "valueM": 5.65,
-        "previousValueM": 5.58,
+        "date": "2026-12-15T08:00:00Z",
+        "valueM": 5.68,
+        "previousValueM": 5.63,
         "trend": "crece",
         "status": "",
         "condition": "crece:x",
@@ -2169,60 +2131,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T13:00:00.000Z",
-            5.62
-          ],
-          [
-            "2026-12-13T14:00:00.000Z",
-            5.6
-          ],
-          [
-            "2026-12-13T15:00:00.000Z",
-            5.62
-          ],
-          [
-            "2026-12-13T16:00:00.000Z",
-            5.6
-          ],
-          [
-            "2026-12-13T17:00:00.000Z",
-            5.6
-          ],
-          [
-            "2026-12-13T18:00:00.000Z",
-            5.58
-          ],
-          [
-            "2026-12-13T19:00:00.000Z",
-            5.62
-          ],
-          [
-            "2026-12-13T20:00:00.000Z",
-            5.63
-          ],
-          [
-            "2026-12-13T21:00:00.000Z",
+            "2026-12-14T19:00:00.000Z",
             5.64
           ],
           [
-            "2026-12-13T22:00:00.000Z",
+            "2026-12-14T20:00:00.000Z",
+            5.67
+          ],
+          [
+            "2026-12-14T21:00:00.000Z",
+            5.68
+          ],
+          [
+            "2026-12-14T22:00:00.000Z",
             5.66
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            5.66
+            "2026-12-14T23:00:00.000Z",
+            5.69
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            5.66
-          ],
-          [
-            "2026-12-14T01:00:00.000Z",
-            5.64
-          ],
-          [
-            "2026-12-14T02:00:00.000Z",
+            "2026-12-15T00:00:00.000Z",
             5.65
+          ],
+          [
+            "2026-12-15T01:00:00.000Z",
+            5.68
+          ],
+          [
+            "2026-12-15T02:00:00.000Z",
+            5.67
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            5.66
+          ],
+          [
+            "2026-12-15T04:00:00.000Z",
+            5.67
+          ],
+          [
+            "2026-12-15T05:00:00.000Z",
+            5.69
+          ],
+          [
+            "2026-12-15T06:00:00.000Z",
+            5.68
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            5.68
+          ],
+          [
+            "2026-12-15T08:00:00.000Z",
+            5.68
           ]
         ]
       },
@@ -2230,9 +2192,9 @@
         "name": "Paraná - Goya",
         "lat": -29.165,
         "lng": -59.32833333,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 5.48,
-        "previousValueM": 5.46,
+        "date": "2026-12-15T07:00:00Z",
+        "valueM": 5.5,
+        "previousValueM": 5.48,
         "trend": "crece",
         "status": "alerta",
         "condition": "crece:a",
@@ -2242,38 +2204,6 @@
         "evacuationLevelM": 5.699999809265137,
         "lowWaterLevelM": 2.2300000190734863,
         "timeseries": [
-          [
-            "2026-12-11T19:00:00.000Z",
-            5.46
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            5.46
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            5.46
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            5.46
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            5.46
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            5.46
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            5.46
-          ],
-          [
-            "2026-12-12T23:00:00.000Z",
-            5.46
-          ],
           [
             "2026-12-13T03:00:00.000Z",
             5.46
@@ -2297,6 +2227,38 @@
           [
             "2026-12-13T23:00:00.000Z",
             5.48
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            5.49
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            5.49
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            5.48
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            5.48
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            5.49
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            5.49
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            5.5
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            5.5
           ]
         ]
       },
@@ -2304,58 +2266,18 @@
         "name": "Paraná - Itatí",
         "lat": -27.26638889,
         "lng": -58.24444444,
-        "date": "2026-12-14T01:00:00Z",
-        "valueM": 6.56,
-        "previousValueM": 6.3,
+        "date": "2026-12-14T11:00:00Z",
+        "valueM": 6.9,
+        "previousValueM": 6.35,
         "trend": "crece",
-        "status": "normal",
-        "condition": "crece:n",
+        "status": "alerta",
+        "condition": "crece:a",
         "seriesId": 6711,
         "river": null,
         "alertLevelM": 6.840000152587891,
         "evacuationLevelM": 7.539999961853027,
         "lowWaterLevelM": 2.740000009536743,
         "timeseries": [
-          [
-            "2026-12-13T12:00:00.000Z",
-            6.43
-          ],
-          [
-            "2026-12-13T13:00:00.000Z",
-            6.44
-          ],
-          [
-            "2026-12-13T14:00:00.000Z",
-            6.44
-          ],
-          [
-            "2026-12-13T15:00:00.000Z",
-            6.45
-          ],
-          [
-            "2026-12-13T16:00:00.000Z",
-            6.46
-          ],
-          [
-            "2026-12-13T17:00:00.000Z",
-            6.46
-          ],
-          [
-            "2026-12-13T18:00:00.000Z",
-            6.47
-          ],
-          [
-            "2026-12-13T19:00:00.000Z",
-            6.48
-          ],
-          [
-            "2026-12-13T20:00:00.000Z",
-            6.49
-          ],
-          [
-            "2026-12-13T21:00:00.000Z",
-            6.5
-          ],
           [
             "2026-12-13T22:00:00.000Z",
             6.51
@@ -2371,6 +2293,46 @@
           [
             "2026-12-14T01:00:00.000Z",
             6.56
+          ],
+          [
+            "2026-12-14T02:00:00.000Z",
+            6.58
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            6.62
+          ],
+          [
+            "2026-12-14T04:00:00.000Z",
+            6.65
+          ],
+          [
+            "2026-12-14T05:00:00.000Z",
+            6.71
+          ],
+          [
+            "2026-12-14T06:00:00.000Z",
+            6.75
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            6.77
+          ],
+          [
+            "2026-12-14T08:00:00.000Z",
+            6.81
+          ],
+          [
+            "2026-12-14T09:00:00.000Z",
+            6.84
+          ],
+          [
+            "2026-12-14T10:00:00.000Z",
+            6.86
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            6.9
           ]
         ]
       },
@@ -2378,26 +2340,18 @@
         "name": "Paso de la Patria",
         "lat": -27.33333333,
         "lng": -58.58333333,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 6.3,
-        "previousValueM": 6.22,
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 6.5,
+        "previousValueM": 6.3,
         "trend": "crece",
-        "status": "normal",
-        "condition": "crece:n",
+        "status": "alerta",
+        "condition": "crece:a",
         "seriesId": 18,
         "river": "PARANAMED",
         "alertLevelM": 6.5,
         "evacuationLevelM": 7.0,
         "lowWaterLevelM": 2.200000047683716,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            6.35
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            6.25
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             6.17
@@ -2417,6 +2371,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             6.3
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            6.5
           ]
         ]
       },
@@ -2424,26 +2382,18 @@
         "name": "Paso de los Libres",
         "lat": -29.71666667,
         "lng": -57.08333333,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 3.55,
-        "previousValueM": 3.64,
-        "trend": "baja",
+        "date": "2026-12-14T15:00:00Z",
+        "valueM": 3.89,
+        "previousValueM": 3.55,
+        "trend": "crece",
         "status": "normal",
-        "condition": "baja:n",
+        "condition": "crece:n",
         "seriesId": 72,
         "river": "URUGUAY",
         "alertLevelM": 7.5,
         "evacuationLevelM": 8.5,
         "lowWaterLevelM": 0.8999999761581421,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.08
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            4.59
-          ],
           [
             "2026-12-08T15:00:00.000Z",
             4.35
@@ -2467,6 +2417,14 @@
           [
             "2026-12-13T03:00:00.000Z",
             3.55
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            3.63
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            3.89
           ]
         ]
       },
@@ -2474,22 +2432,18 @@
         "name": "Riachuelo - P.P. San Cayetano",
         "lat": -27.54638889,
         "lng": -58.68166667,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 4.12,
-        "previousValueM": 4.12,
-        "trend": "permanece",
+        "date": "2026-12-14T23:00:00Z",
+        "valueM": 4.32,
+        "previousValueM": 4.11,
+        "trend": "crece",
         "status": "",
-        "condition": "permanece:x",
+        "condition": "crece:x",
         "seriesId": 43191,
         "river": null,
         "alertLevelM": null,
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-07T19:00:00.000Z",
-            4.04
-          ],
           [
             "2026-12-08T19:00:00.000Z",
             4.0
@@ -2533,6 +2487,10 @@
           [
             "2026-12-13T23:00:00.000Z",
             4.12
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            4.32
           ]
         ]
       },
@@ -2540,26 +2498,18 @@
         "name": "Santo Tomé",
         "lat": -28.55,
         "lng": -56.03333333,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 4.46,
-        "previousValueM": 4.53,
-        "trend": "baja",
+        "date": "2026-12-14T15:00:00Z",
+        "valueM": 5.03,
+        "previousValueM": 4.46,
+        "trend": "crece",
         "status": "normal",
-        "condition": "baja:n",
+        "condition": "crece:n",
         "seriesId": 68,
         "river": "URUGUAY",
         "alertLevelM": 11.5,
         "evacuationLevelM": 12.5,
         "lowWaterLevelM": 1.3200000524520874,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.33
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            5.22
-          ],
           [
             "2026-12-08T15:00:00.000Z",
             5.1
@@ -2583,6 +2533,14 @@
           [
             "2026-12-13T03:00:00.000Z",
             4.46
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            4.4
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            5.03
           ]
         ]
       },
@@ -2590,8 +2548,8 @@
         "name": "Uruguay - Monte Caseros",
         "lat": -30.25166667,
         "lng": -57.62166667,
-        "date": "2026-12-14T01:00:00Z",
-        "valueM": 3.23,
+        "date": "2026-12-14T05:00:00Z",
+        "valueM": 3.37,
         "previousValueM": 3.04,
         "trend": "crece",
         "status": "",
@@ -2602,22 +2560,6 @@
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-13T12:00:00.000Z",
-            3.04
-          ],
-          [
-            "2026-12-13T13:00:00.000Z",
-            3.04
-          ],
-          [
-            "2026-12-13T14:00:00.000Z",
-            3.04
-          ],
-          [
-            "2026-12-13T15:00:00.000Z",
-            3.04
-          ],
           [
             "2026-12-13T16:00:00.000Z",
             3.04
@@ -2657,6 +2599,22 @@
           [
             "2026-12-14T01:00:00.000Z",
             3.23
+          ],
+          [
+            "2026-12-14T02:00:00.000Z",
+            3.27
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            3.3
+          ],
+          [
+            "2026-12-14T04:00:00.000Z",
+            3.34
+          ],
+          [
+            "2026-12-14T05:00:00.000Z",
+            3.37
           ]
         ]
       },
@@ -2664,50 +2622,18 @@
         "name": "Uruguay - Paso de los Libres",
         "lat": -29.72194444,
         "lng": -57.08305556,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 4.13,
+        "date": "2026-12-15T07:00:00Z",
+        "valueM": 4.52,
         "previousValueM": 4.13,
-        "trend": "permanece",
+        "trend": "crece",
         "status": "",
-        "condition": "permanece:x",
+        "condition": "crece:x",
         "seriesId": 33988,
         "river": null,
         "alertLevelM": null,
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T19:00:00.000Z",
-            4.13
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            4.13
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            4.13
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            4.13
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            4.13
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            4.13
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            4.13
-          ],
-          [
-            "2026-12-12T23:00:00.000Z",
-            4.13
-          ],
           [
             "2026-12-13T03:00:00.000Z",
             4.13
@@ -2731,6 +2657,38 @@
           [
             "2026-12-13T23:00:00.000Z",
             4.13
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            4.13
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            4.13
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            4.16
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            4.22
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            4.27
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            4.32
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            4.41
+          ],
+          [
+            "2026-12-15T07:00:00.000Z",
+            4.52
           ]
         ]
       },
@@ -2738,46 +2696,18 @@
         "name": "Uruguay - Santo Tomé",
         "lat": -28.545,
         "lng": -56.02888889,
-        "date": "2026-12-13T23:00:00Z",
-        "valueM": 4.43,
-        "previousValueM": 4.51,
-        "trend": "baja",
+        "date": "2026-12-15T03:00:00Z",
+        "valueM": 7.7,
+        "previousValueM": 4.42,
+        "trend": "crece",
         "status": "",
-        "condition": "baja:x",
+        "condition": "crece:x",
         "seriesId": 33189,
         "river": null,
         "alertLevelM": null,
         "evacuationLevelM": null,
         "lowWaterLevelM": null,
         "timeseries": [
-          [
-            "2026-12-11T19:00:00.000Z",
-            4.59
-          ],
-          [
-            "2026-12-11T23:00:00.000Z",
-            4.57
-          ],
-          [
-            "2026-12-12T03:00:00.000Z",
-            4.53
-          ],
-          [
-            "2026-12-12T07:00:00.000Z",
-            4.52
-          ],
-          [
-            "2026-12-12T11:00:00.000Z",
-            4.51
-          ],
-          [
-            "2026-12-12T15:00:00.000Z",
-            4.52
-          ],
-          [
-            "2026-12-12T19:00:00.000Z",
-            4.5
-          ],
           [
             "2026-12-12T23:00:00.000Z",
             4.47
@@ -2805,6 +2735,34 @@
           [
             "2026-12-13T23:00:00.000Z",
             4.43
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            4.55
+          ],
+          [
+            "2026-12-14T07:00:00.000Z",
+            4.71
+          ],
+          [
+            "2026-12-14T11:00:00.000Z",
+            5.0
+          ],
+          [
+            "2026-12-14T15:00:00.000Z",
+            5.48
+          ],
+          [
+            "2026-12-14T19:00:00.000Z",
+            6.13
+          ],
+          [
+            "2026-12-14T23:00:00.000Z",
+            6.88
+          ],
+          [
+            "2026-12-15T03:00:00.000Z",
+            7.7
           ]
         ]
       },
@@ -2812,26 +2770,18 @@
         "name": "Yapeyú",
         "lat": -29.470031,
         "lng": -56.810674,
-        "date": "2026-12-13T03:00:00Z",
-        "valueM": 3.86,
-        "previousValueM": 3.94,
-        "trend": "baja",
+        "date": "2026-12-14T03:00:00Z",
+        "valueM": 3.9,
+        "previousValueM": 3.86,
+        "trend": "crece",
         "status": "normal",
-        "condition": "baja:n",
+        "condition": "crece:n",
         "seriesId": 71,
         "river": "URUGUAY",
         "alertLevelM": 9.5,
         "evacuationLevelM": 10.5,
         "lowWaterLevelM": 0.0,
         "timeseries": [
-          [
-            "2026-12-07T03:00:00.000Z",
-            5.13
-          ],
-          [
-            "2026-12-08T03:00:00.000Z",
-            4.85
-          ],
           [
             "2026-12-09T03:00:00.000Z",
             4.54
@@ -2851,6 +2801,10 @@
           [
             "2026-12-13T03:00:00.000Z",
             3.86
+          ],
+          [
+            "2026-12-14T03:00:00.000Z",
+            3.9
           ]
         ]
       }
@@ -2889,26 +2843,18 @@
           "name": "Alvear",
           "lat": -29.1,
           "lng": -56.55,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 4.2,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 4.26,
           "previousValueM": 4.2,
-          "trend": "permanece",
+          "trend": "crece",
           "status": "normal",
-          "condition": "permanece:n",
+          "condition": "crece:n",
           "seriesId": 69,
           "river": "URUGUAY",
           "alertLevelM": 9.5,
           "evacuationLevelM": 11.0,
           "lowWaterLevelM": 0.8899999856948853,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.45
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              5.2
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               4.8
@@ -2928,6 +2874,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               4.2
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              4.26
             ]
           ]
         }
@@ -2952,20 +2902,16 @@
           "lng": -59.32444444,
           "date": "2026-12-08T19:00:00Z",
           "valueM": 2.43,
-          "previousValueM": 2.24,
-          "trend": "crece",
+          "previousValueM": null,
+          "trend": "baja",
           "status": "",
-          "condition": "crece:x",
+          "condition": "baja:x",
           "seriesId": 9200,
           "river": null,
           "alertLevelM": null,
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-07T11:00:00.000Z",
-              2.24
-            ],
             [
               "2026-12-08T11:00:00.000Z",
               2.56
@@ -2999,9 +2945,9 @@
           "name": "Aº Batel - Paso Cerrito",
           "lat": -29.03111111,
           "lng": -58.78833333,
-          "date": "2026-12-13T23:00:00Z",
-          "valueM": 1.93,
-          "previousValueM": 1.82,
+          "date": "2026-12-15T07:00:00Z",
+          "valueM": 2.04,
+          "previousValueM": 1.9,
           "trend": "crece",
           "status": "",
           "condition": "crece:x",
@@ -3011,38 +2957,6 @@
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T19:00:00.000Z",
-              1.87
-            ],
-            [
-              "2026-12-11T23:00:00.000Z",
-              1.86
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              1.85
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              1.83
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              1.83
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              1.82
-            ],
-            [
-              "2026-12-12T19:00:00.000Z",
-              1.81
-            ],
-            [
-              "2026-12-12T23:00:00.000Z",
-              1.79
-            ],
             [
               "2026-12-13T03:00:00.000Z",
               1.78
@@ -3066,6 +2980,38 @@
             [
               "2026-12-13T23:00:00.000Z",
               1.93
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              1.98
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              2.02
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              2.04
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              2.05
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              2.06
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              2.05
+            ],
+            [
+              "2026-12-15T03:00:00.000Z",
+              2.05
+            ],
+            [
+              "2026-12-15T07:00:00.000Z",
+              2.04
             ]
           ]
         }
@@ -3103,9 +3049,9 @@
           "name": "Bella Vista",
           "lat": -28.51840072,
           "lng": -59.05931723,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 5.87,
-          "previousValueM": 5.85,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 5.91,
+          "previousValueM": 5.87,
           "trend": "crece",
           "status": "normal",
           "condition": "crece:n",
@@ -3115,14 +3061,6 @@
           "evacuationLevelM": 6.400000095367432,
           "lowWaterLevelM": 3.0,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.97
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              5.97
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               5.97
@@ -3142,6 +3080,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               5.87
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              5.91
             ]
           ]
         }
@@ -3164,26 +3106,18 @@
           "name": "Bompland",
           "lat": -29.872652,
           "lng": -57.332887,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 3.3,
-          "previousValueM": 3.42,
-          "trend": "baja",
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 3.5,
+          "previousValueM": 3.3,
+          "trend": "crece",
           "status": "normal",
-          "condition": "baja:n",
+          "condition": "crece:n",
           "seriesId": 73,
           "river": "URUGUAY",
           "alertLevelM": 7.900000095367432,
           "evacuationLevelM": 10.800000190734863,
           "lowWaterLevelM": 0.0,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              4.91
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              4.28
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               3.97
@@ -3203,6 +3137,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               3.3
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              3.5
             ]
           ]
         }
@@ -3255,9 +3193,9 @@
           "name": "Corrientes",
           "lat": -27.46364349,
           "lng": -58.8388696,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 6.19,
-          "previousValueM": 6.12,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 6.29,
+          "previousValueM": 6.19,
           "trend": "crece",
           "status": "normal",
           "condition": "crece:n",
@@ -3267,14 +3205,6 @@
           "evacuationLevelM": 7.0,
           "lowWaterLevelM": 1.8300000429153442,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              6.27
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              6.18
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               6.11
@@ -3294,6 +3224,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               6.19
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              6.29
             ]
           ]
         }
@@ -3316,26 +3250,18 @@
           "name": "Empedrado",
           "lat": -27.95412346,
           "lng": -58.81852419,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 5.47,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 5.5,
           "previousValueM": 5.47,
-          "trend": "permanece",
+          "trend": "crece",
           "status": "normal",
-          "condition": "permanece:n",
+          "condition": "crece:n",
           "seriesId": 21,
           "river": "PARANAINF",
           "alertLevelM": 6.5,
           "evacuationLevelM": 6.699999809265137,
           "lowWaterLevelM": 2.799999952316284,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.65
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              5.57
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               5.55
@@ -3355,6 +3281,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               5.47
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              5.5
             ]
           ]
         }
@@ -3392,26 +3322,18 @@
           "name": "Esquina",
           "lat": -30.01924089,
           "lng": -59.53663483,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 5.14,
-          "previousValueM": 5.15,
-          "trend": "baja",
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 5.23,
+          "previousValueM": 5.14,
+          "trend": "crece",
           "status": "alerta",
-          "condition": "baja:a",
+          "condition": "crece:a",
           "seriesId": 25,
           "river": "PARANAINF",
           "alertLevelM": 5.0,
           "evacuationLevelM": 5.400000095367432,
           "lowWaterLevelM": 2.200000047683716,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.15
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              5.17
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               5.17
@@ -3431,6 +3353,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               5.14
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              5.23
             ]
           ]
         }
@@ -3453,26 +3379,18 @@
           "name": "Garruchos",
           "lat": -28.18333333,
           "lng": -55.65,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 3.0,
-          "previousValueM": 3.16,
-          "trend": "baja",
+          "date": "2026-12-14T15:00:00Z",
+          "valueM": 4.9,
+          "previousValueM": 3.0,
+          "trend": "crece",
           "status": "normal",
-          "condition": "baja:n",
+          "condition": "crece:n",
           "seriesId": 67,
           "river": "URUGUAY",
           "alertLevelM": 12.0,
           "evacuationLevelM": 14.0,
           "lowWaterLevelM": 0.029999999329447746,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              4.14
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              3.9
-            ],
             [
               "2026-12-08T15:00:00.000Z",
               3.88
@@ -3496,6 +3414,14 @@
             [
               "2026-12-13T03:00:00.000Z",
               3.0
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              3.39
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              4.9
             ]
           ]
         }
@@ -3518,9 +3444,9 @@
           "name": "Goya",
           "lat": -29.14376844,
           "lng": -59.27303952,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 5.48,
-          "previousValueM": 5.47,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 5.5,
+          "previousValueM": 5.48,
           "trend": "crece",
           "status": "alerta",
           "condition": "crece:a",
@@ -3530,14 +3456,6 @@
           "evacuationLevelM": 5.699999809265137,
           "lowWaterLevelM": 2.2300000190734863,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.55
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              5.54
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               5.52
@@ -3557,6 +3475,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               5.48
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              5.5
             ]
           ]
         }
@@ -3594,9 +3516,9 @@
           "name": "Itá Ibaté",
           "lat": -27.42336098,
           "lng": -57.33326783,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 5.2,
-          "previousValueM": 5.05,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 5.45,
+          "previousValueM": 5.2,
           "trend": "crece",
           "status": "normal",
           "condition": "crece:n",
@@ -3606,14 +3528,6 @@
           "evacuationLevelM": 7.5,
           "lowWaterLevelM": 1.340000033378601,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              4.75
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              4.75
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               4.75
@@ -3633,6 +3547,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               5.2
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              5.45
             ]
           ]
         }
@@ -3655,9 +3573,9 @@
           "name": "Itatí",
           "lat": -27.26677773,
           "lng": -58.24407387,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 6.44,
-          "previousValueM": 6.34,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 6.52,
+          "previousValueM": 6.44,
           "trend": "crece",
           "status": "normal",
           "condition": "crece:n",
@@ -3667,14 +3585,6 @@
           "evacuationLevelM": 7.5,
           "lowWaterLevelM": 2.700000047683716,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              6.48
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              6.22
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               6.2
@@ -3694,6 +3604,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               6.44
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              6.52
             ]
           ]
         }
@@ -3716,26 +3630,18 @@
           "name": "Ituzaingó",
           "lat": -27.58333333,
           "lng": -56.7,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 3.23,
-          "previousValueM": 3.0,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 3.52,
+          "previousValueM": 3.23,
           "trend": "crece",
-          "status": "normal",
-          "condition": "crece:n",
+          "status": "alerta",
+          "condition": "crece:a",
           "seriesId": 15,
           "river": "PARANAMED",
           "alertLevelM": 3.5,
           "evacuationLevelM": 4.0,
           "lowWaterLevelM": 0.8100000023841858,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              2.4
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              2.42
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               2.45
@@ -3755,6 +3661,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               3.23
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              3.52
             ]
           ]
         }
@@ -3777,7 +3687,7 @@
           "name": "La Cruz",
           "lat": -29.18062,
           "lng": -56.633977,
-          "date": "2026-12-13T03:00:00Z",
+          "date": "2026-12-14T03:00:00Z",
           "valueM": 4.2,
           "previousValueM": 4.2,
           "trend": "permanece",
@@ -3789,14 +3699,6 @@
           "evacuationLevelM": 11.5,
           "lowWaterLevelM": 0.25999999046325684,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.54
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              5.1
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               4.78
@@ -3815,6 +3717,10 @@
             ],
             [
               "2026-12-13T03:00:00.000Z",
+              4.2
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
               4.2
             ]
           ]
@@ -3868,9 +3774,9 @@
           "name": "Corrientes - Los Laureles",
           "lat": -29.75722222,
           "lng": -59.21722222,
-          "date": "2026-12-13T19:00:00Z",
-          "valueM": 2.89,
-          "previousValueM": 2.85,
+          "date": "2026-12-14T23:00:00Z",
+          "valueM": 2.96,
+          "previousValueM": 2.87,
           "trend": "crece",
           "status": "",
           "condition": "crece:x",
@@ -3880,34 +3786,6 @@
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T15:00:00.000Z",
-              2.84
-            ],
-            [
-              "2026-12-11T19:00:00.000Z",
-              2.85
-            ],
-            [
-              "2026-12-11T23:00:00.000Z",
-              2.85
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              2.85
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              2.85
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              2.85
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              2.85
-            ],
             [
               "2026-12-12T19:00:00.000Z",
               2.84
@@ -3935,6 +3813,34 @@
             [
               "2026-12-13T19:00:00.000Z",
               2.89
+            ],
+            [
+              "2026-12-13T23:00:00.000Z",
+              2.89
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              2.9
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              2.9
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              2.92
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              2.93
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              2.94
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              2.96
             ]
           ]
         }
@@ -3957,9 +3863,9 @@
           "name": "Miriñay - Paso Mesa",
           "lat": -28.91666667,
           "lng": -57.23638889,
-          "date": "2026-12-13T23:00:00Z",
-          "valueM": 2.57,
-          "previousValueM": 2.54,
+          "date": "2026-12-15T07:00:00Z",
+          "valueM": 2.64,
+          "previousValueM": 2.56,
           "trend": "crece",
           "status": "",
           "condition": "crece:x",
@@ -3969,38 +3875,6 @@
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T19:00:00.000Z",
-              2.54
-            ],
-            [
-              "2026-12-11T23:00:00.000Z",
-              2.55
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              2.55
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              2.55
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              2.54
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              2.54
-            ],
-            [
-              "2026-12-12T19:00:00.000Z",
-              2.53
-            ],
-            [
-              "2026-12-12T23:00:00.000Z",
-              2.54
-            ],
             [
               "2026-12-13T03:00:00.000Z",
               2.54
@@ -4024,6 +3898,38 @@
             [
               "2026-12-13T23:00:00.000Z",
               2.57
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              2.59
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              2.6
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              2.61
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              2.62
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              2.62
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              2.63
+            ],
+            [
+              "2026-12-15T03:00:00.000Z",
+              2.64
+            ],
+            [
+              "2026-12-15T07:00:00.000Z",
+              2.64
             ]
           ]
         }
@@ -4046,9 +3952,9 @@
           "name": "Miriñay - San Roquito",
           "lat": -29.29694444,
           "lng": -57.56555556,
-          "date": "2026-12-13T23:00:00Z",
-          "valueM": 3.82,
-          "previousValueM": 3.57,
+          "date": "2026-12-15T07:00:00Z",
+          "valueM": 4.99,
+          "previousValueM": 3.8,
           "trend": "crece",
           "status": "",
           "condition": "crece:x",
@@ -4058,38 +3964,6 @@
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T19:00:00.000Z",
-              3.64
-            ],
-            [
-              "2026-12-11T23:00:00.000Z",
-              3.67
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              3.68
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              3.66
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              3.62
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              3.54
-            ],
-            [
-              "2026-12-12T19:00:00.000Z",
-              3.46
-            ],
-            [
-              "2026-12-12T23:00:00.000Z",
-              3.46
-            ],
             [
               "2026-12-13T03:00:00.000Z",
               3.49
@@ -4113,6 +3987,38 @@
             [
               "2026-12-13T23:00:00.000Z",
               3.82
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              4.14
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              4.43
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              4.68
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              4.81
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              4.82
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              4.88
+            ],
+            [
+              "2026-12-15T03:00:00.000Z",
+              4.95
+            ],
+            [
+              "2026-12-15T07:00:00.000Z",
+              4.99
             ]
           ]
         }
@@ -4135,9 +4041,9 @@
           "name": "Mocoretá",
           "lat": -30.715682,
           "lng": -57.81776,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 7.56,
-          "previousValueM": 7.76,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 7.34,
+          "previousValueM": 7.56,
           "trend": "baja",
           "status": "normal",
           "condition": "baja:n",
@@ -4147,14 +4053,6 @@
           "evacuationLevelM": 12.0,
           "lowWaterLevelM": 5.239999771118164,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              9.12
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              8.98
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               8.75
@@ -4174,6 +4072,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               7.56
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              7.34
             ]
           ]
         }
@@ -4196,9 +4098,9 @@
           "name": "Aº Mocoretá - RN Nº 14",
           "lat": -30.6275,
           "lng": -57.98277778,
-          "date": "2026-12-13T23:00:00Z",
-          "valueM": 1.64,
-          "previousValueM": 1.52,
+          "date": "2026-12-15T07:00:00Z",
+          "valueM": 2.28,
+          "previousValueM": 1.72,
           "trend": "crece",
           "status": "",
           "condition": "crece:x",
@@ -4208,38 +4110,6 @@
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T15:00:00.000Z",
-              1.52
-            ],
-            [
-              "2026-12-11T19:00:00.000Z",
-              1.52
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              1.52
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              1.52
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              1.52
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              1.52
-            ],
-            [
-              "2026-12-12T19:00:00.000Z",
-              1.52
-            ],
-            [
-              "2026-12-12T23:00:00.000Z",
-              1.52
-            ],
             [
               "2026-12-13T03:00:00.000Z",
               1.52
@@ -4263,6 +4133,38 @@
             [
               "2026-12-13T23:00:00.000Z",
               1.64
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              1.96
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              2.14
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              2.24
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              2.28
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              2.29
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              2.29
+            ],
+            [
+              "2026-12-15T03:00:00.000Z",
+              2.28
+            ],
+            [
+              "2026-12-15T07:00:00.000Z",
+              2.28
             ]
           ]
         }
@@ -4285,9 +4187,9 @@
           "name": "Mocoretá - RN Nº 127",
           "lat": -30.10833333,
           "lng": -58.05888889,
-          "date": "2026-12-13T23:00:00Z",
-          "valueM": 3.87,
-          "previousValueM": 2.33,
+          "date": "2026-12-15T07:00:00Z",
+          "valueM": 4.78,
+          "previousValueM": 3.73,
           "trend": "crece",
           "status": "",
           "condition": "crece:x",
@@ -4297,38 +4199,6 @@
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T19:00:00.000Z",
-              2.2
-            ],
-            [
-              "2026-12-11T23:00:00.000Z",
-              2.24
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              2.27
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              2.3
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              2.33
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              2.35
-            ],
-            [
-              "2026-12-12T19:00:00.000Z",
-              2.36
-            ],
-            [
-              "2026-12-12T23:00:00.000Z",
-              2.37
-            ],
             [
               "2026-12-13T03:00:00.000Z",
               2.61
@@ -4352,6 +4222,38 @@
             [
               "2026-12-13T23:00:00.000Z",
               3.87
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              4.08
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              4.19
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              4.4
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              4.71
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              4.83
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              4.82
+            ],
+            [
+              "2026-12-15T03:00:00.000Z",
+              4.79
+            ],
+            [
+              "2026-12-15T07:00:00.000Z",
+              4.78
             ]
           ]
         }
@@ -4374,26 +4276,18 @@
           "name": "Monte Caseros",
           "lat": -30.25,
           "lng": -57.63333333,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 2.62,
-          "previousValueM": 2.92,
-          "trend": "baja",
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 3.12,
+          "previousValueM": 2.62,
+          "trend": "crece",
           "status": "normal",
-          "condition": "baja:n",
+          "condition": "crece:n",
           "seriesId": 74,
           "river": "URUGUAY",
           "alertLevelM": 7.5,
           "evacuationLevelM": 8.5,
           "lowWaterLevelM": 0.800000011920929,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              4.4
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              3.77
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               3.48
@@ -4413,6 +4307,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               2.62
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              3.12
             ]
           ]
         }
@@ -4465,58 +4363,18 @@
           "name": "Paraná - Itatí",
           "lat": -27.26638889,
           "lng": -58.24444444,
-          "date": "2026-12-14T01:00:00Z",
-          "valueM": 6.56,
-          "previousValueM": 6.3,
+          "date": "2026-12-14T11:00:00Z",
+          "valueM": 6.9,
+          "previousValueM": 6.35,
           "trend": "crece",
-          "status": "normal",
-          "condition": "crece:n",
+          "status": "alerta",
+          "condition": "crece:a",
           "seriesId": 6711,
           "river": null,
           "alertLevelM": 6.840000152587891,
           "evacuationLevelM": 7.539999961853027,
           "lowWaterLevelM": 2.740000009536743,
           "timeseries": [
-            [
-              "2026-12-13T12:00:00.000Z",
-              6.43
-            ],
-            [
-              "2026-12-13T13:00:00.000Z",
-              6.44
-            ],
-            [
-              "2026-12-13T14:00:00.000Z",
-              6.44
-            ],
-            [
-              "2026-12-13T15:00:00.000Z",
-              6.45
-            ],
-            [
-              "2026-12-13T16:00:00.000Z",
-              6.46
-            ],
-            [
-              "2026-12-13T17:00:00.000Z",
-              6.46
-            ],
-            [
-              "2026-12-13T18:00:00.000Z",
-              6.47
-            ],
-            [
-              "2026-12-13T19:00:00.000Z",
-              6.48
-            ],
-            [
-              "2026-12-13T20:00:00.000Z",
-              6.49
-            ],
-            [
-              "2026-12-13T21:00:00.000Z",
-              6.5
-            ],
             [
               "2026-12-13T22:00:00.000Z",
               6.51
@@ -4532,6 +4390,46 @@
             [
               "2026-12-14T01:00:00.000Z",
               6.56
+            ],
+            [
+              "2026-12-14T02:00:00.000Z",
+              6.58
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              6.62
+            ],
+            [
+              "2026-12-14T04:00:00.000Z",
+              6.65
+            ],
+            [
+              "2026-12-14T05:00:00.000Z",
+              6.71
+            ],
+            [
+              "2026-12-14T06:00:00.000Z",
+              6.75
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              6.77
+            ],
+            [
+              "2026-12-14T08:00:00.000Z",
+              6.81
+            ],
+            [
+              "2026-12-14T09:00:00.000Z",
+              6.84
+            ],
+            [
+              "2026-12-14T10:00:00.000Z",
+              6.86
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              6.9
             ]
           ]
         }
@@ -4554,26 +4452,18 @@
           "name": "Paso de la Patria",
           "lat": -27.33333333,
           "lng": -58.58333333,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 6.3,
-          "previousValueM": 6.22,
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 6.5,
+          "previousValueM": 6.3,
           "trend": "crece",
-          "status": "normal",
-          "condition": "crece:n",
+          "status": "alerta",
+          "condition": "crece:a",
           "seriesId": 18,
           "river": "PARANAMED",
           "alertLevelM": 6.5,
           "evacuationLevelM": 7.0,
           "lowWaterLevelM": 2.200000047683716,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              6.35
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              6.25
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               6.17
@@ -4593,6 +4483,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               6.3
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              6.5
             ]
           ]
         }
@@ -4615,26 +4509,18 @@
           "name": "Paso de los Libres",
           "lat": -29.71666667,
           "lng": -57.08333333,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 3.55,
-          "previousValueM": 3.64,
-          "trend": "baja",
+          "date": "2026-12-14T15:00:00Z",
+          "valueM": 3.89,
+          "previousValueM": 3.55,
+          "trend": "crece",
           "status": "normal",
-          "condition": "baja:n",
+          "condition": "crece:n",
           "seriesId": 72,
           "river": "URUGUAY",
           "alertLevelM": 7.5,
           "evacuationLevelM": 8.5,
           "lowWaterLevelM": 0.8999999761581421,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.08
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              4.59
-            ],
             [
               "2026-12-08T15:00:00.000Z",
               4.35
@@ -4658,6 +4544,14 @@
             [
               "2026-12-13T03:00:00.000Z",
               3.55
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              3.63
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              3.89
             ]
           ]
         }
@@ -4680,9 +4574,9 @@
           "name": "Miriñay - Paso Ledesma",
           "lat": -29.84583333,
           "lng": -57.675,
-          "date": "2026-12-13T23:00:00Z",
-          "valueM": 4.11,
-          "previousValueM": 2.53,
+          "date": "2026-12-15T07:00:00Z",
+          "valueM": 5.1,
+          "previousValueM": 3.94,
           "trend": "crece",
           "status": "",
           "condition": "crece:x",
@@ -4692,38 +4586,6 @@
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T19:00:00.000Z",
-              2.48
-            ],
-            [
-              "2026-12-11T23:00:00.000Z",
-              2.49
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              2.5
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              2.51
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              2.52
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              2.54
-            ],
-            [
-              "2026-12-12T19:00:00.000Z",
-              2.54
-            ],
-            [
-              "2026-12-12T23:00:00.000Z",
-              2.55
-            ],
             [
               "2026-12-13T03:00:00.000Z",
               2.84
@@ -4747,6 +4609,38 @@
             [
               "2026-12-13T23:00:00.000Z",
               4.11
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              4.62
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              4.8
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              4.92
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              4.99
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              5.06
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              5.08
+            ],
+            [
+              "2026-12-15T03:00:00.000Z",
+              5.1
+            ],
+            [
+              "2026-12-15T07:00:00.000Z",
+              5.1
             ]
           ]
         }
@@ -4769,9 +4663,9 @@
           "name": "Corriente - Paso Lucero",
           "lat": -28.995,
           "lng": -58.55833333,
-          "date": "2026-12-14T02:00:00Z",
-          "valueM": 3.51,
-          "previousValueM": 3.44,
+          "date": "2026-12-15T08:00:00Z",
+          "valueM": 3.65,
+          "previousValueM": 3.47,
           "trend": "crece",
           "status": "",
           "condition": "crece:x",
@@ -4782,60 +4676,60 @@
           "lowWaterLevelM": null,
           "timeseries": [
             [
-              "2026-12-13T13:00:00.000Z",
-              3.44
+              "2026-12-14T19:00:00.000Z",
+              3.59
             ],
             [
-              "2026-12-13T14:00:00.000Z",
-              3.44
+              "2026-12-14T20:00:00.000Z",
+              3.6
             ],
             [
-              "2026-12-13T15:00:00.000Z",
-              3.44
+              "2026-12-14T21:00:00.000Z",
+              3.6
             ],
             [
-              "2026-12-13T16:00:00.000Z",
-              3.45
+              "2026-12-14T22:00:00.000Z",
+              3.6
             ],
             [
-              "2026-12-13T17:00:00.000Z",
-              3.45
+              "2026-12-14T23:00:00.000Z",
+              3.61
             ],
             [
-              "2026-12-13T18:00:00.000Z",
-              3.45
+              "2026-12-15T00:00:00.000Z",
+              3.61
             ],
             [
-              "2026-12-13T19:00:00.000Z",
-              3.45
+              "2026-12-15T01:00:00.000Z",
+              3.62
             ],
             [
-              "2026-12-13T20:00:00.000Z",
-              3.46
+              "2026-12-15T02:00:00.000Z",
+              3.62
             ],
             [
-              "2026-12-13T21:00:00.000Z",
-              3.48
+              "2026-12-15T03:00:00.000Z",
+              3.63
             ],
             [
-              "2026-12-13T22:00:00.000Z",
-              3.48
+              "2026-12-15T04:00:00.000Z",
+              3.63
             ],
             [
-              "2026-12-13T23:00:00.000Z",
-              3.49
+              "2026-12-15T05:00:00.000Z",
+              3.64
             ],
             [
-              "2026-12-14T00:00:00.000Z",
-              3.5
+              "2026-12-15T06:00:00.000Z",
+              3.64
             ],
             [
-              "2026-12-14T01:00:00.000Z",
-              3.5
+              "2026-12-15T07:00:00.000Z",
+              3.64
             ],
             [
-              "2026-12-14T02:00:00.000Z",
-              3.51
+              "2026-12-15T08:00:00.000Z",
+              3.65
             ]
           ]
         }
@@ -4858,12 +4752,12 @@
           "name": "Aº Riachuelo - RP Nº5",
           "lat": -27.51055556,
           "lng": -58.56972222,
-          "date": "2026-12-14T01:00:00Z",
-          "valueM": 2.52,
-          "previousValueM": 2.63,
-          "trend": "baja",
+          "date": "2026-12-15T08:00:00Z",
+          "valueM": 2.92,
+          "previousValueM": 2.53,
+          "trend": "crece",
           "status": "",
-          "condition": "baja:x",
+          "condition": "crece:x",
           "seriesId": 9551,
           "river": null,
           "alertLevelM": null,
@@ -4871,60 +4765,60 @@
           "lowWaterLevelM": null,
           "timeseries": [
             [
-              "2026-12-13T12:00:00.000Z",
-              2.55
+              "2026-12-14T19:00:00.000Z",
+              2.78
             ],
             [
-              "2026-12-13T13:00:00.000Z",
-              2.54
+              "2026-12-14T20:00:00.000Z",
+              2.8
             ],
             [
-              "2026-12-13T14:00:00.000Z",
-              2.54
+              "2026-12-14T21:00:00.000Z",
+              2.81
             ],
             [
-              "2026-12-13T15:00:00.000Z",
-              2.54
+              "2026-12-14T22:00:00.000Z",
+              2.83
             ],
             [
-              "2026-12-13T16:00:00.000Z",
-              2.53
+              "2026-12-14T23:00:00.000Z",
+              2.84
             ],
             [
-              "2026-12-13T17:00:00.000Z",
-              2.53
+              "2026-12-15T00:00:00.000Z",
+              2.85
             ],
             [
-              "2026-12-13T18:00:00.000Z",
-              2.53
+              "2026-12-15T01:00:00.000Z",
+              2.86
             ],
             [
-              "2026-12-13T19:00:00.000Z",
-              2.53
+              "2026-12-15T02:00:00.000Z",
+              2.87
             ],
             [
-              "2026-12-13T20:00:00.000Z",
-              2.52
+              "2026-12-15T03:00:00.000Z",
+              2.88
             ],
             [
-              "2026-12-13T21:00:00.000Z",
-              2.53
+              "2026-12-15T04:00:00.000Z",
+              2.89
             ],
             [
-              "2026-12-13T22:00:00.000Z",
-              2.53
+              "2026-12-15T05:00:00.000Z",
+              2.89
             ],
             [
-              "2026-12-13T23:00:00.000Z",
-              2.52
+              "2026-12-15T06:00:00.000Z",
+              2.9
             ],
             [
-              "2026-12-14T00:00:00.000Z",
-              2.51
+              "2026-12-15T07:00:00.000Z",
+              2.91
             ],
             [
-              "2026-12-14T01:00:00.000Z",
-              2.52
+              "2026-12-15T08:00:00.000Z",
+              2.92
             ]
           ]
         }
@@ -4992,26 +4886,18 @@
           "name": "Santo Tomé",
           "lat": -28.55,
           "lng": -56.03333333,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 4.46,
-          "previousValueM": 4.53,
-          "trend": "baja",
+          "date": "2026-12-14T15:00:00Z",
+          "valueM": 5.03,
+          "previousValueM": 4.46,
+          "trend": "crece",
           "status": "normal",
-          "condition": "baja:n",
+          "condition": "crece:n",
           "seriesId": 68,
           "river": "URUGUAY",
           "alertLevelM": 11.5,
           "evacuationLevelM": 12.5,
           "lowWaterLevelM": 1.3200000524520874,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.33
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              5.22
-            ],
             [
               "2026-12-08T15:00:00.000Z",
               5.1
@@ -5035,6 +4921,14 @@
             [
               "2026-12-13T03:00:00.000Z",
               4.46
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              4.4
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              5.03
             ]
           ]
         }
@@ -5087,50 +4981,18 @@
           "name": "Uruguay - Paso de los Libres",
           "lat": -29.72194444,
           "lng": -57.08305556,
-          "date": "2026-12-13T23:00:00Z",
-          "valueM": 4.13,
+          "date": "2026-12-15T07:00:00Z",
+          "valueM": 4.52,
           "previousValueM": 4.13,
-          "trend": "permanece",
+          "trend": "crece",
           "status": "",
-          "condition": "permanece:x",
+          "condition": "crece:x",
           "seriesId": 33988,
           "river": null,
           "alertLevelM": null,
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T19:00:00.000Z",
-              4.13
-            ],
-            [
-              "2026-12-11T23:00:00.000Z",
-              4.13
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              4.13
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              4.13
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              4.13
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              4.13
-            ],
-            [
-              "2026-12-12T19:00:00.000Z",
-              4.13
-            ],
-            [
-              "2026-12-12T23:00:00.000Z",
-              4.13
-            ],
             [
               "2026-12-13T03:00:00.000Z",
               4.13
@@ -5154,6 +5016,38 @@
             [
               "2026-12-13T23:00:00.000Z",
               4.13
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              4.13
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              4.13
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              4.16
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              4.22
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              4.27
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              4.32
+            ],
+            [
+              "2026-12-15T03:00:00.000Z",
+              4.41
+            ],
+            [
+              "2026-12-15T07:00:00.000Z",
+              4.52
             ]
           ]
         }
@@ -5176,46 +5070,18 @@
           "name": "Uruguay - Santo Tomé",
           "lat": -28.545,
           "lng": -56.02888889,
-          "date": "2026-12-13T23:00:00Z",
-          "valueM": 4.43,
-          "previousValueM": 4.51,
-          "trend": "baja",
+          "date": "2026-12-15T03:00:00Z",
+          "valueM": 7.7,
+          "previousValueM": 4.42,
+          "trend": "crece",
           "status": "",
-          "condition": "baja:x",
+          "condition": "crece:x",
           "seriesId": 33189,
           "river": null,
           "alertLevelM": null,
           "evacuationLevelM": null,
           "lowWaterLevelM": null,
           "timeseries": [
-            [
-              "2026-12-11T19:00:00.000Z",
-              4.59
-            ],
-            [
-              "2026-12-11T23:00:00.000Z",
-              4.57
-            ],
-            [
-              "2026-12-12T03:00:00.000Z",
-              4.53
-            ],
-            [
-              "2026-12-12T07:00:00.000Z",
-              4.52
-            ],
-            [
-              "2026-12-12T11:00:00.000Z",
-              4.51
-            ],
-            [
-              "2026-12-12T15:00:00.000Z",
-              4.52
-            ],
-            [
-              "2026-12-12T19:00:00.000Z",
-              4.5
-            ],
             [
               "2026-12-12T23:00:00.000Z",
               4.47
@@ -5243,6 +5109,34 @@
             [
               "2026-12-13T23:00:00.000Z",
               4.43
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              4.55
+            ],
+            [
+              "2026-12-14T07:00:00.000Z",
+              4.71
+            ],
+            [
+              "2026-12-14T11:00:00.000Z",
+              5.0
+            ],
+            [
+              "2026-12-14T15:00:00.000Z",
+              5.48
+            ],
+            [
+              "2026-12-14T19:00:00.000Z",
+              6.13
+            ],
+            [
+              "2026-12-14T23:00:00.000Z",
+              6.88
+            ],
+            [
+              "2026-12-15T03:00:00.000Z",
+              7.7
             ]
           ]
         }
@@ -5295,26 +5189,18 @@
           "name": "Yapeyú",
           "lat": -29.470031,
           "lng": -56.810674,
-          "date": "2026-12-13T03:00:00Z",
-          "valueM": 3.86,
-          "previousValueM": 3.94,
-          "trend": "baja",
+          "date": "2026-12-14T03:00:00Z",
+          "valueM": 3.9,
+          "previousValueM": 3.86,
+          "trend": "crece",
           "status": "normal",
-          "condition": "baja:n",
+          "condition": "crece:n",
           "seriesId": 71,
           "river": "URUGUAY",
           "alertLevelM": 9.5,
           "evacuationLevelM": 10.5,
           "lowWaterLevelM": 0.0,
           "timeseries": [
-            [
-              "2026-12-07T03:00:00.000Z",
-              5.13
-            ],
-            [
-              "2026-12-08T03:00:00.000Z",
-              4.85
-            ],
             [
               "2026-12-09T03:00:00.000Z",
               4.54
@@ -5334,6 +5220,10 @@
             [
               "2026-12-13T03:00:00.000Z",
               3.86
+            ],
+            [
+              "2026-12-14T03:00:00.000Z",
+              3.9
             ]
           ]
         }
@@ -6076,13 +5966,295 @@
     ]
   },
   "snih": {
-    "pointCount": 0,
-    "observations": [],
-    "metadata": {},
+    "pointCount": 10,
+    "observations": [
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13842",
+        "name": "Batel - RN 123",
+        "river": "Batel",
+        "department": "San Roque",
+        "lat": -28.8997222222222,
+        "lng": -58.6749444444444,
+        "valueM": 3.47,
+        "date": "2026-12-14T15:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 49.409,
+        "elevationSystem": 5
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13858",
+        "name": "Caa Carai",
+        "river": "Aguapey",
+        "department": "Ituzaingó",
+        "lat": -27.8245277777778,
+        "lng": -56.2584444444444,
+        "valueM": 5.15,
+        "date": "2026-12-15T07:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 69.704,
+        "elevationSystem": 5
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13805",
+        "name": "Corrientes",
+        "river": "Paraná",
+        "department": "Capital",
+        "lat": -27.4597222222222,
+        "lng": -58.8333333333333,
+        "valueM": 6.7,
+        "date": "2026-12-15T08:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 42.3908,
+        "elevationSystem": 4
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13839",
+        "name": "Empedrado - RP 6",
+        "river": "Empedrado",
+        "department": "Empedrado",
+        "lat": -27.8011111111111,
+        "lng": -58.505,
+        "valueM": 3.16,
+        "date": "2026-12-15T07:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 53.806,
+        "elevationSystem": 5
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13857",
+        "name": "Garruchos",
+        "river": "Uruguay",
+        "department": "Santo Tomé",
+        "lat": -28.1755555555556,
+        "lng": -55.6434722222222,
+        "valueM": 10.62,
+        "date": "2026-12-15T07:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 53.009,
+        "elevationSystem": 5
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13862",
+        "name": "Itati",
+        "river": "Paraná",
+        "department": "Itatí",
+        "lat": -27.26625,
+        "lng": -58.2443055555556,
+        "valueM": 6.9,
+        "date": "2026-12-14T11:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 45.119,
+        "elevationSystem": 5
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13845",
+        "name": "Mocoretá - RN 14",
+        "river": "Mocoretá",
+        "department": "Monte Caseros",
+        "lat": -30.6279444444444,
+        "lng": -57.9831666666667,
+        "valueM": 2.28,
+        "date": "2026-12-15T07:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 32.034,
+        "elevationSystem": 5
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13884",
+        "name": "Paraná - Bella Vista",
+        "river": "Paraná",
+        "department": "",
+        "lat": -28.5052777777778,
+        "lng": -59.0497222222222,
+        "valueM": 5.68,
+        "date": "2026-12-15T08:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 0,
+        "elevationSystem": -1
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13802",
+        "name": "Paso de los Libres",
+        "river": "Uruguay",
+        "department": "Paso de los Libres",
+        "lat": -29.7193611111111,
+        "lng": -57.084,
+        "valueM": 4.52,
+        "date": "2026-12-15T07:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 39.6,
+        "elevationSystem": 4
+      },
+      {
+        "sourceId": "snih",
+        "sourceLabel": "Sistema Nacional de Información Hídrica",
+        "sourceUrl": "https://snih.hidricosargentina.gob.ar/",
+        "validation": "telemétrica sin validación definitiva",
+        "unit": "m",
+        "stationId": "13832",
+        "name": "San Roquito",
+        "river": "Miriñay",
+        "department": "Paso de los Libres",
+        "lat": -29.2968333333333,
+        "lng": -57.5651666666667,
+        "valueM": 4.99,
+        "date": "2026-12-15T07:00:00.000Z",
+        "previousValueM": null,
+        "trend": "",
+        "status": "Dato telemétrico preliminar",
+        "condition": "",
+        "alertLevelM": null,
+        "evacuationLevelM": null,
+        "lowWaterLevelM": null,
+        "timeseries": [],
+        "automatic": true,
+        "transmission": "T",
+        "zeroScaleM": 49.08,
+        "elevationSystem": 5
+      }
+    ],
+    "metadata": {
+      "inventoryCount": 28,
+      "requestedCount": 28,
+      "failedCount": 0,
+      "missingHeightCount": 18,
+      "stationEndpoint": "https://snih.hidricosargentina.gob.ar/Filtros.aspx/LeerEstaciones",
+      "measurementEndpoint": "https://snih.hidricosargentina.gob.ar/MuestraDatos.aspx/LeerDatosActuales"
+    },
     "status": {
-      "ok": false,
+      "ok": true,
       "label": "Sistema Nacional de Información Hídrica",
-      "error": "SNIH no devolvió estaciones telemétricas hidrométricas para Corrientes"
+      "count": 10,
+      "inventoryCount": 28,
+      "requestedCount": 28,
+      "failedCount": 0,
+      "missingHeightCount": 18
     }
   },
   "salto": {
@@ -6100,10 +6272,10 @@
         "department": "",
         "lat": -28.416682,
         "lng": -56.542211,
-        "valueM": 4.2,
-        "date": "2026-12-14T01:00:00.000Z",
-        "previousValueM": 4.19,
-        "trend": "sube",
+        "valueM": 4.56,
+        "date": "2026-12-15T08:00:00.000Z",
+        "previousValueM": 4.56,
+        "trend": "estable",
         "status": "Dato operativo telemétrico",
         "condition": "",
         "alertLevelM": null,
@@ -6111,60 +6283,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T21:45:00.000Z",
-            4.16
+            "2026-12-15T04:45:00.000Z",
+            4.54
           ],
           [
-            "2026-12-13T22:00:00.000Z",
-            4.16
+            "2026-12-15T05:00:00.000Z",
+            4.54
           ],
           [
-            "2026-12-13T22:15:00.000Z",
-            4.16
+            "2026-12-15T05:15:00.000Z",
+            4.54
           ],
           [
-            "2026-12-13T22:30:00.000Z",
-            4.16
+            "2026-12-15T05:30:00.000Z",
+            4.54
           ],
           [
-            "2026-12-13T22:45:00.000Z",
-            4.16
+            "2026-12-15T05:45:00.000Z",
+            4.54
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            4.16
+            "2026-12-15T06:00:00.000Z",
+            4.54
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            4.16
+            "2026-12-15T06:15:00.000Z",
+            4.54
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            4.16
+            "2026-12-15T06:30:00.000Z",
+            4.55
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            4.17
+            "2026-12-15T06:45:00.000Z",
+            4.55
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            4.18
+            "2026-12-15T07:00:00.000Z",
+            4.55
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            4.18
+            "2026-12-15T07:15:00.000Z",
+            4.55
           ],
           [
-            "2026-12-14T00:30:00.000Z",
-            4.18
+            "2026-12-15T07:30:00.000Z",
+            4.56
           ],
           [
-            "2026-12-14T00:45:00.000Z",
-            4.19
+            "2026-12-15T07:45:00.000Z",
+            4.56
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            4.2
+            "2026-12-15T08:00:00.000Z",
+            4.56
           ]
         ],
         "automatic": true,
@@ -6172,7 +6344,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T01:00:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:00:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6186,10 +6358,10 @@
         "department": "",
         "lat": -29.112957,
         "lng": -56.555522,
-        "valueM": 4.53,
-        "date": "2026-12-14T01:45:00.000Z",
-        "previousValueM": 4.53,
-        "trend": "estable",
+        "valueM": 5.88,
+        "date": "2026-12-15T08:15:00.000Z",
+        "previousValueM": 5.86,
+        "trend": "sube",
         "status": "Dato operativo telemétrico",
         "condition": "",
         "alertLevelM": null,
@@ -6197,60 +6369,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T22:30:00.000Z",
-            4.43
+            "2026-12-15T05:00:00.000Z",
+            5.56
           ],
           [
-            "2026-12-13T22:45:00.000Z",
-            4.43
+            "2026-12-15T05:15:00.000Z",
+            5.59
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            4.5
+            "2026-12-15T05:30:00.000Z",
+            5.61
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            4.54
+            "2026-12-15T05:45:00.000Z",
+            5.64
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            4.59
+            "2026-12-15T06:00:00.000Z",
+            5.66
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            4.55
+            "2026-12-15T06:15:00.000Z",
+            5.68
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            4.54
+            "2026-12-15T06:30:00.000Z",
+            5.7
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            4.53
+            "2026-12-15T06:45:00.000Z",
+            5.74
           ],
           [
-            "2026-12-14T00:30:00.000Z",
-            4.54
+            "2026-12-15T07:00:00.000Z",
+            5.76
           ],
           [
-            "2026-12-14T00:45:00.000Z",
-            4.53
+            "2026-12-15T07:15:00.000Z",
+            5.78
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            4.53
+            "2026-12-15T07:30:00.000Z",
+            5.81
           ],
           [
-            "2026-12-14T01:15:00.000Z",
-            4.53
+            "2026-12-15T07:45:00.000Z",
+            5.84
           ],
           [
-            "2026-12-14T01:30:00.000Z",
-            4.53
+            "2026-12-15T08:00:00.000Z",
+            5.86
           ],
           [
-            "2026-12-14T01:45:00.000Z",
-            4.53
+            "2026-12-15T08:15:00.000Z",
+            5.88
           ]
         ],
         "automatic": true,
@@ -6258,7 +6430,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T02:15:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:15:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6272,9 +6444,9 @@
         "department": "",
         "lat": -28.177515,
         "lng": -55.642269,
-        "valueM": 3.55,
-        "date": "2026-12-14T02:00:00.000Z",
-        "previousValueM": 3.5,
+        "valueM": 10.78,
+        "date": "2026-12-15T08:00:00.000Z",
+        "previousValueM": 10.73,
         "trend": "sube",
         "status": "Dato operativo telemétrico",
         "condition": "",
@@ -6283,60 +6455,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T22:45:00.000Z",
-            3.33
+            "2026-12-15T04:45:00.000Z",
+            10.15
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            3.33
+            "2026-12-15T05:00:00.000Z",
+            10.23
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            3.33
+            "2026-12-15T05:15:00.000Z",
+            10.3
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            3.35
+            "2026-12-15T05:30:00.000Z",
+            10.35
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            3.38
+            "2026-12-15T05:45:00.000Z",
+            10.35
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            3.38
+            "2026-12-15T06:00:00.000Z",
+            10.43
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            3.4
+            "2026-12-15T06:15:00.000Z",
+            10.45
           ],
           [
-            "2026-12-14T00:30:00.000Z",
-            3.4
+            "2026-12-15T06:30:00.000Z",
+            10.5
           ],
           [
-            "2026-12-14T00:45:00.000Z",
-            3.43
+            "2026-12-15T06:45:00.000Z",
+            10.55
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            3.45
+            "2026-12-15T07:00:00.000Z",
+            10.6
           ],
           [
-            "2026-12-14T01:15:00.000Z",
-            3.45
+            "2026-12-15T07:15:00.000Z",
+            10.63
           ],
           [
-            "2026-12-14T01:30:00.000Z",
-            3.5
+            "2026-12-15T07:30:00.000Z",
+            10.68
           ],
           [
-            "2026-12-14T01:45:00.000Z",
-            3.5
+            "2026-12-15T07:45:00.000Z",
+            10.73
           ],
           [
-            "2026-12-14T02:00:00.000Z",
-            3.55
+            "2026-12-15T08:00:00.000Z",
+            10.78
           ]
         ],
         "automatic": true,
@@ -6345,7 +6517,7 @@
           "H",
           "Q"
         ],
-        "lastTransmissionAt": "2026-12-14T02:00:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:00:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6359,10 +6531,10 @@
         "department": "",
         "lat": -29.845637,
         "lng": -57.674446,
-        "valueM": 4.36,
-        "date": "2026-12-14T00:15:00.000Z",
-        "previousValueM": 4.32,
-        "trend": "sube",
+        "valueM": 5.09,
+        "date": "2026-12-15T08:15:00.000Z",
+        "previousValueM": 5.09,
+        "trend": "estable",
         "status": "Dato operativo telemétrico",
         "condition": "",
         "alertLevelM": null,
@@ -6370,60 +6542,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T21:00:00.000Z",
-            3.83
+            "2026-12-15T05:00:00.000Z",
+            5.07
           ],
           [
-            "2026-12-13T21:15:00.000Z",
-            3.87
+            "2026-12-15T05:15:00.000Z",
+            5.07
           ],
           [
-            "2026-12-13T21:30:00.000Z",
-            3.87
+            "2026-12-15T05:30:00.000Z",
+            5.07
           ],
           [
-            "2026-12-13T21:45:00.000Z",
-            3.94
+            "2026-12-15T05:45:00.000Z",
+            5.07
           ],
           [
-            "2026-12-13T22:00:00.000Z",
-            3.98
+            "2026-12-15T06:00:00.000Z",
+            5.07
           ],
           [
-            "2026-12-13T22:15:00.000Z",
-            4.02
+            "2026-12-15T06:15:00.000Z",
+            5.09
           ],
           [
-            "2026-12-13T22:30:00.000Z",
-            4.07
+            "2026-12-15T06:30:00.000Z",
+            5.07
           ],
           [
-            "2026-12-13T22:45:00.000Z",
-            4.13
+            "2026-12-15T06:45:00.000Z",
+            5.07
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            4.15
+            "2026-12-15T07:00:00.000Z",
+            5.07
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            4.22
+            "2026-12-15T07:15:00.000Z",
+            5.09
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            4.24
+            "2026-12-15T07:30:00.000Z",
+            5.09
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            4.28
+            "2026-12-15T07:45:00.000Z",
+            5.09
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            4.32
+            "2026-12-15T08:00:00.000Z",
+            5.09
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            4.36
+            "2026-12-15T08:15:00.000Z",
+            5.09
           ]
         ],
         "automatic": true,
@@ -6432,7 +6604,7 @@
           "H",
           "Q"
         ],
-        "lastTransmissionAt": "2026-12-14T00:15:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:15:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6446,10 +6618,10 @@
         "department": "",
         "lat": -30.690307,
         "lng": -57.820722,
-        "valueM": 33.42,
-        "date": "2026-12-14T02:00:00.000Z",
-        "previousValueM": 33.4,
-        "trend": "sube",
+        "valueM": 33.34,
+        "date": "2026-12-15T08:15:00.000Z",
+        "previousValueM": 33.34,
+        "trend": "estable",
         "status": "Dato operativo telemétrico",
         "condition": "",
         "alertLevelM": null,
@@ -6457,60 +6629,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T22:45:00.000Z",
-            33.39
+            "2026-12-15T05:00:00.000Z",
+            33.35
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            33.4
+            "2026-12-15T05:15:00.000Z",
+            33.35
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            33.41
+            "2026-12-15T05:30:00.000Z",
+            33.35
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            33.4
+            "2026-12-15T05:45:00.000Z",
+            33.35
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            33.4
+            "2026-12-15T06:00:00.000Z",
+            33.35
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            33.39
+            "2026-12-15T06:15:00.000Z",
+            33.35
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            33.38
+            "2026-12-15T06:30:00.000Z",
+            33.35
           ],
           [
-            "2026-12-14T00:30:00.000Z",
-            33.38
+            "2026-12-15T06:45:00.000Z",
+            33.35
           ],
           [
-            "2026-12-14T00:45:00.000Z",
-            33.39
+            "2026-12-15T07:00:00.000Z",
+            33.34
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            33.39
+            "2026-12-15T07:15:00.000Z",
+            33.34
           ],
           [
-            "2026-12-14T01:15:00.000Z",
-            33.39
+            "2026-12-15T07:30:00.000Z",
+            33.34
           ],
           [
-            "2026-12-14T01:30:00.000Z",
-            33.4
+            "2026-12-15T07:45:00.000Z",
+            33.34
           ],
           [
-            "2026-12-14T01:45:00.000Z",
-            33.4
+            "2026-12-15T08:00:00.000Z",
+            33.34
           ],
           [
-            "2026-12-14T02:00:00.000Z",
-            33.42
+            "2026-12-15T08:15:00.000Z",
+            33.34
           ]
         ],
         "automatic": true,
@@ -6518,7 +6690,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T02:00:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:15:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6532,10 +6704,10 @@
         "department": "",
         "lat": -30.626772,
         "lng": -57.982836,
-        "valueM": 34.9,
-        "date": "2026-12-14T00:15:00.000Z",
-        "previousValueM": 34.87,
-        "trend": "sube",
+        "valueM": 35.45,
+        "date": "2026-12-15T08:15:00.000Z",
+        "previousValueM": 35.45,
+        "trend": "estable",
         "status": "Dato operativo telemétrico",
         "condition": "",
         "alertLevelM": null,
@@ -6543,60 +6715,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T21:00:00.000Z",
-            34.6
+            "2026-12-15T05:00:00.000Z",
+            35.45
           ],
           [
-            "2026-12-13T21:15:00.000Z",
-            34.62
+            "2026-12-15T05:15:00.000Z",
+            35.45
           ],
           [
-            "2026-12-13T21:30:00.000Z",
-            34.65
+            "2026-12-15T05:30:00.000Z",
+            35.45
           ],
           [
-            "2026-12-13T21:45:00.000Z",
-            34.66
+            "2026-12-15T05:45:00.000Z",
+            35.45
           ],
           [
-            "2026-12-13T22:00:00.000Z",
-            34.69
+            "2026-12-15T06:00:00.000Z",
+            35.44
           ],
           [
-            "2026-12-13T22:15:00.000Z",
-            34.71
+            "2026-12-15T06:15:00.000Z",
+            35.44
           ],
           [
-            "2026-12-13T22:30:00.000Z",
-            34.74
+            "2026-12-15T06:30:00.000Z",
+            35.44
           ],
           [
-            "2026-12-13T22:45:00.000Z",
-            34.76
+            "2026-12-15T06:45:00.000Z",
+            35.44
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            34.79
+            "2026-12-15T07:00:00.000Z",
+            35.45
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            34.81
+            "2026-12-15T07:15:00.000Z",
+            35.45
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            34.82
+            "2026-12-15T07:30:00.000Z",
+            35.44
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            34.85
+            "2026-12-15T07:45:00.000Z",
+            35.45
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            34.87
+            "2026-12-15T08:00:00.000Z",
+            35.45
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            34.9
+            "2026-12-15T08:15:00.000Z",
+            35.45
           ]
         ],
         "automatic": true,
@@ -6604,7 +6776,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T00:15:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:15:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6618,10 +6790,10 @@
         "department": "",
         "lat": -30.249296,
         "lng": -57.622519,
-        "valueM": 3.21,
-        "date": "2026-12-14T01:45:00.000Z",
-        "previousValueM": 3.2,
-        "trend": "sube",
+        "valueM": 3.66,
+        "date": "2026-12-15T08:15:00.000Z",
+        "previousValueM": 3.66,
+        "trend": "estable",
         "status": "Dato operativo telemétrico",
         "condition": "",
         "alertLevelM": null,
@@ -6629,60 +6801,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T22:30:00.000Z",
-            3.06
+            "2026-12-15T05:00:00.000Z",
+            3.65
           ],
           [
-            "2026-12-13T22:45:00.000Z",
-            3.07
+            "2026-12-15T05:15:00.000Z",
+            3.65
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            3.07
+            "2026-12-15T05:30:00.000Z",
+            3.65
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            3.1
+            "2026-12-15T05:45:00.000Z",
+            3.65
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            3.11
+            "2026-12-15T06:00:00.000Z",
+            3.65
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            3.14
+            "2026-12-15T06:15:00.000Z",
+            3.65
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            3.14
+            "2026-12-15T06:30:00.000Z",
+            3.65
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            3.15
+            "2026-12-15T06:45:00.000Z",
+            3.65
           ],
           [
-            "2026-12-14T00:30:00.000Z",
-            3.16
+            "2026-12-15T07:00:00.000Z",
+            3.65
           ],
           [
-            "2026-12-14T00:45:00.000Z",
-            3.17
+            "2026-12-15T07:15:00.000Z",
+            3.65
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            3.19
+            "2026-12-15T07:30:00.000Z",
+            3.66
           ],
           [
-            "2026-12-14T01:15:00.000Z",
-            3.19
+            "2026-12-15T07:45:00.000Z",
+            3.66
           ],
           [
-            "2026-12-14T01:30:00.000Z",
-            3.2
+            "2026-12-15T08:00:00.000Z",
+            3.66
           ],
           [
-            "2026-12-14T01:45:00.000Z",
-            3.21
+            "2026-12-15T08:15:00.000Z",
+            3.66
           ]
         ],
         "automatic": true,
@@ -6690,7 +6862,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T01:45:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:15:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6704,9 +6876,9 @@
         "department": "",
         "lat": -29.721745,
         "lng": -57.082856,
-        "valueM": 3.94,
-        "date": "2026-12-14T02:00:00.000Z",
-        "previousValueM": 3.92,
+        "valueM": 4.54,
+        "date": "2026-12-15T08:15:00.000Z",
+        "previousValueM": 4.51,
         "trend": "sube",
         "status": "Dato operativo telemétrico",
         "condition": "",
@@ -6715,60 +6887,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T22:45:00.000Z",
-            3.83
+            "2026-12-15T05:00:00.000Z",
+            4.45
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            3.83
+            "2026-12-15T05:15:00.000Z",
+            4.45
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            3.83
+            "2026-12-15T05:30:00.000Z",
+            4.47
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            3.83
+            "2026-12-15T05:45:00.000Z",
+            4.45
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            3.85
+            "2026-12-15T06:00:00.000Z",
+            4.47
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            3.85
+            "2026-12-15T06:15:00.000Z",
+            4.47
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            3.87
+            "2026-12-15T06:30:00.000Z",
+            4.47
           ],
           [
-            "2026-12-14T00:30:00.000Z",
-            3.9
+            "2026-12-15T06:45:00.000Z",
+            4.49
           ],
           [
-            "2026-12-14T00:45:00.000Z",
-            3.9
+            "2026-12-15T07:00:00.000Z",
+            4.47
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            3.92
+            "2026-12-15T07:15:00.000Z",
+            4.51
           ],
           [
-            "2026-12-14T01:15:00.000Z",
-            3.92
+            "2026-12-15T07:30:00.000Z",
+            4.51
           ],
           [
-            "2026-12-14T01:30:00.000Z",
-            3.9
+            "2026-12-15T07:45:00.000Z",
+            4.51
           ],
           [
-            "2026-12-14T01:45:00.000Z",
-            3.92
+            "2026-12-15T08:00:00.000Z",
+            4.51
           ],
           [
-            "2026-12-14T02:00:00.000Z",
-            3.94
+            "2026-12-15T08:15:00.000Z",
+            4.54
           ]
         ],
         "automatic": true,
@@ -6776,7 +6948,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T02:00:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:15:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6790,10 +6962,10 @@
         "department": "",
         "lat": -29.296744,
         "lng": -57.565952,
-        "valueM": 4.37,
-        "date": "2026-12-14T00:15:00.000Z",
-        "previousValueM": 4.36,
-        "trend": "sube",
+        "valueM": 5.33,
+        "date": "2026-12-15T08:15:00.000Z",
+        "previousValueM": 5.33,
+        "trend": "estable",
         "status": "Dato operativo telemétrico",
         "condition": "",
         "alertLevelM": null,
@@ -6801,60 +6973,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T21:00:00.000Z",
-            4.04
+            "2026-12-15T05:00:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T21:15:00.000Z",
-            4.05
+            "2026-12-15T05:15:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T21:30:00.000Z",
-            4.13
+            "2026-12-15T05:30:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T21:45:00.000Z",
-            4.15
+            "2026-12-15T05:45:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T22:00:00.000Z",
-            4.17
+            "2026-12-15T06:00:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T22:15:00.000Z",
-            4.2
+            "2026-12-15T06:15:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T22:30:00.000Z",
-            4.21
+            "2026-12-15T06:30:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T22:45:00.000Z",
-            4.24
+            "2026-12-15T06:45:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            4.26
+            "2026-12-15T07:00:00.000Z",
+            5.31
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            4.29
+            "2026-12-15T07:15:00.000Z",
+            5.32
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            4.31
+            "2026-12-15T07:30:00.000Z",
+            5.32
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            4.33
+            "2026-12-15T07:45:00.000Z",
+            5.33
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            4.36
+            "2026-12-15T08:00:00.000Z",
+            5.33
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            4.37
+            "2026-12-15T08:15:00.000Z",
+            5.33
           ]
         ],
         "automatic": true,
@@ -6862,7 +7034,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T00:15:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:15:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6876,10 +7048,10 @@
         "department": "",
         "lat": -28.545073,
         "lng": -56.028995,
-        "valueM": 4.55,
-        "date": "2026-12-14T02:00:00.000Z",
-        "previousValueM": 4.55,
-        "trend": "estable",
+        "valueM": 8.64,
+        "date": "2026-12-15T08:15:00.000Z",
+        "previousValueM": 8.6,
+        "trend": "sube",
         "status": "Dato operativo telemétrico",
         "condition": "",
         "alertLevelM": null,
@@ -6887,60 +7059,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T22:45:00.000Z",
-            4.46
+            "2026-12-15T05:00:00.000Z",
+            8.04
           ],
           [
-            "2026-12-13T23:00:00.000Z",
-            4.46
+            "2026-12-15T05:15:00.000Z",
+            8.14
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            4.48
+            "2026-12-15T05:30:00.000Z",
+            8.18
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            4.48
+            "2026-12-15T05:45:00.000Z",
+            8.23
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            4.48
+            "2026-12-15T06:00:00.000Z",
+            8.28
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            4.49
+            "2026-12-15T06:15:00.000Z",
+            8.31
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            4.46
+            "2026-12-15T06:30:00.000Z",
+            8.36
           ],
           [
-            "2026-12-14T00:30:00.000Z",
-            4.48
+            "2026-12-15T06:45:00.000Z",
+            8.39
           ],
           [
-            "2026-12-14T00:45:00.000Z",
-            4.56
+            "2026-12-15T07:00:00.000Z",
+            8.44
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            4.59
+            "2026-12-15T07:15:00.000Z",
+            8.48
           ],
           [
-            "2026-12-14T01:15:00.000Z",
-            4.54
+            "2026-12-15T07:30:00.000Z",
+            8.53
           ],
           [
-            "2026-12-14T01:30:00.000Z",
-            4.53
+            "2026-12-15T07:45:00.000Z",
+            8.58
           ],
           [
-            "2026-12-14T01:45:00.000Z",
-            4.55
+            "2026-12-15T08:00:00.000Z",
+            8.6
           ],
           [
-            "2026-12-14T02:00:00.000Z",
-            4.55
+            "2026-12-15T08:15:00.000Z",
+            8.64
           ]
         ],
         "automatic": true,
@@ -6948,7 +7120,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T02:00:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:15:00.000Z"
       },
       {
         "sourceId": "salto",
@@ -6962,9 +7134,9 @@
         "department": "",
         "lat": -29.470444,
         "lng": -56.81167,
-        "valueM": 4.08,
-        "date": "2026-12-14T02:15:00.000Z",
-        "previousValueM": 4.05,
+        "valueM": 5.04,
+        "date": "2026-12-15T08:00:00.000Z",
+        "previousValueM": 5.03,
         "trend": "sube",
         "status": "Dato operativo telemétrico",
         "condition": "",
@@ -6973,60 +7145,60 @@
         "lowWaterLevelM": null,
         "timeseries": [
           [
-            "2026-12-13T23:00:00.000Z",
-            3.99
+            "2026-12-15T04:45:00.000Z",
+            4.84
           ],
           [
-            "2026-12-13T23:15:00.000Z",
-            3.99
+            "2026-12-15T05:00:00.000Z",
+            4.85
           ],
           [
-            "2026-12-13T23:30:00.000Z",
-            3.98
+            "2026-12-15T05:15:00.000Z",
+            4.86
           ],
           [
-            "2026-12-13T23:45:00.000Z",
-            3.98
+            "2026-12-15T05:30:00.000Z",
+            4.88
           ],
           [
-            "2026-12-14T00:00:00.000Z",
-            3.99
+            "2026-12-15T05:45:00.000Z",
+            4.89
           ],
           [
-            "2026-12-14T00:15:00.000Z",
-            3.99
+            "2026-12-15T06:00:00.000Z",
+            4.91
           ],
           [
-            "2026-12-14T00:30:00.000Z",
-            3.99
+            "2026-12-15T06:15:00.000Z",
+            4.93
           ],
           [
-            "2026-12-14T00:45:00.000Z",
-            4.01
+            "2026-12-15T06:30:00.000Z",
+            4.94
           ],
           [
-            "2026-12-14T01:00:00.000Z",
-            4.03
+            "2026-12-15T06:45:00.000Z",
+            4.95
           ],
           [
-            "2026-12-14T01:15:00.000Z",
-            4.04
+            "2026-12-15T07:00:00.000Z",
+            4.98
           ],
           [
-            "2026-12-14T01:30:00.000Z",
-            4.04
+            "2026-12-15T07:15:00.000Z",
+            4.99
           ],
           [
-            "2026-12-14T01:45:00.000Z",
-            4.05
+            "2026-12-15T07:30:00.000Z",
+            5.01
           ],
           [
-            "2026-12-14T02:00:00.000Z",
-            4.05
+            "2026-12-15T07:45:00.000Z",
+            5.03
           ],
           [
-            "2026-12-14T02:15:00.000Z",
-            4.08
+            "2026-12-15T08:00:00.000Z",
+            5.04
           ]
         ],
         "automatic": true,
@@ -7034,7 +7206,7 @@
           "P",
           "H"
         ],
-        "lastTransmissionAt": "2026-12-14T02:15:00.000Z"
+        "lastTransmissionAt": "2026-12-15T08:00:00.000Z"
       }
     ],
     "metadata": {
@@ -7060,7 +7232,7 @@
   },
   "satelliteFlood": {
     "ok": true,
-    "generatedAt": "2026-12-14T02:35:05.606Z",
+    "generatedAt": "2026-12-15T08:50:37.471Z",
     "availableCount": 3,
     "refreshPolicy": {
       "metadataCacheMinutes": 60,
@@ -7071,19 +7243,19 @@
         "id": "operaS1",
         "label": "NASA OPERA DSWx-S1",
         "available": true,
-        "acquiredAt": "2026-12-13T09:13:46.000Z",
-        "endAt": "2026-12-13T09:14:06.000Z",
-        "date": "2026-12-13",
+        "acquiredAt": "2026-12-14T09:05:29.000Z",
+        "endAt": "2026-12-14T09:05:40.000Z",
+        "date": "2026-12-14",
         "availableDates": [
+          "2026-12-14",
           "2026-12-13",
           "2026-12-12",
           "2026-12-11",
           "2026-12-09",
           "2026-12-08",
-          "2026-12-07",
-          "2026-12-06"
+          "2026-12-07"
         ],
-        "sceneId": "OPERA_L3_DSWx-S1_T20JQL_20261213T091336Z_20261213T193531Z_S1D_30_v1.0",
+        "sceneId": "OPERA_L3_DSWx-S1_T21JUF_20261214T090507Z_20261214T151426Z_S1C_30_v1.0",
         "sourceUrl": "https://www.earthdata.nasa.gov/data/catalog/pocloud-opera-l3-dswx-s1-v1-1.0",
         "discovery": "NASA CMR · intersección espacial con Corrientes"
       },
@@ -7091,19 +7263,19 @@
         "id": "nasaViirsFlood",
         "label": "NASA LANCE VIIRS · inundación 3 días",
         "available": true,
-        "acquiredAt": "2026-12-12T23:00:00.000Z",
-        "endAt": "2026-12-13T23:00:00.000Z",
-        "date": "2026-12-12",
+        "acquiredAt": "2026-12-14T23:00:00.000Z",
+        "endAt": "2026-12-15T23:00:00.000Z",
+        "date": "2026-12-14",
         "availableDates": [
+          "2026-12-14",
+          "2026-12-13",
           "2026-12-12",
           "2026-12-11",
           "2026-12-10",
           "2026-12-09",
-          "2026-12-08",
-          "2026-12-07",
-          "2026-12-06"
+          "2026-12-08"
         ],
-        "sceneId": "VCDWD_L3_F3_NRT.A2026346.h12v11.002.tif",
+        "sceneId": "VCDWD_L3_F3_NRT.A2026348.h12v11.002.tif",
         "sourceUrl": "https://www.earthdata.nasa.gov/data/catalog/lancemodis-vcdwd-l3-nrt-2",
         "discovery": "NASA CMR · intersección espacial con Corrientes"
       },
@@ -7111,19 +7283,18 @@
         "id": "gfmObservedFlood",
         "label": "Copernicus GFM · inundación observada",
         "available": true,
-        "acquiredAt": "2026-12-13T09:13:57.000Z",
+        "acquiredAt": "2026-12-14T22:47:34.000Z",
         "endAt": null,
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "availableDates": [
+          "2026-12-14",
           "2026-12-13",
           "2026-12-12",
           "2026-12-11",
           "2026-12-09",
-          "2026-12-08",
-          "2026-12-07",
-          "2026-12-06"
+          "2026-12-08"
         ],
-        "sceneId": "ENSEMBLE_FLOOD_20261213T091357_VV_SA020M_E075N036T3",
+        "sceneId": "ENSEMBLE_FLOOD_20261214T224734_VV_SA020M_E072N039T3",
         "sourceUrl": "https://global-flood.emergency.copernicus.eu/technical-information/glofas-gfm/",
         "discovery": "Catálogo STAC oficial de GFM · intersección espacial con Corrientes"
       }
@@ -7132,7 +7303,7 @@
   "nasaPower": {
     "endpoint": "https://power.larc.nasa.gov/api/temporal/daily/regional",
     "pointCount": 28,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "parameter": "PRECTOTCORR",
     "parameterLabel": "Precipitación corregida",
     "unit": "mm/día",
@@ -7145,231 +7316,231 @@
       "latitudeDegrees": 0.5,
       "longitudeDegrees": 0.625
     },
-    "requestUrl": "https://power.larc.nasa.gov/api/temporal/daily/regional?latitude-min=-30.8&latitude-max=-27.0&longitude-min=-59.9&longitude-max=-55.5&parameters=PRECTOTCORR&community=AG&start=20261122&end=20261214&format=JSON&time-standard=UTC",
+    "requestUrl": "https://power.larc.nasa.gov/api/temporal/daily/regional?latitude-min=-30.8&latitude-max=-27.0&longitude-min=-59.9&longitude-max=-55.5&parameters=PRECTOTCORR&community=AG&start=20261123&end=20261215&format=JSON&time-standard=UTC",
     "points": [
       {
         "id": "POWER_-30.000_-59.375",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -30.0,
         "lng": -59.375,
         "elevationM": 35.18,
-        "precipitationMm": 7.0
+        "precipitationMm": 121.04
       },
       {
         "id": "POWER_-30.000_-58.750",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -30.0,
         "lng": -58.75,
         "elevationM": 61.55,
-        "precipitationMm": 9.64
+        "precipitationMm": 170.22
       },
       {
         "id": "POWER_-30.000_-58.125",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -30.0,
         "lng": -58.125,
         "elevationM": 75.05,
-        "precipitationMm": 7.85
+        "precipitationMm": 166.91
       },
       {
         "id": "POWER_-30.000_-57.500",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -30.0,
         "lng": -57.5,
         "elevationM": 61.71,
-        "precipitationMm": 5.48
+        "precipitationMm": 112.9
       },
       {
         "id": "POWER_-29.500_-59.375",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.5,
         "lng": -59.375,
         "elevationM": 37.69,
-        "precipitationMm": 5.49
+        "precipitationMm": 150.98
       },
       {
         "id": "POWER_-29.500_-58.750",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.5,
         "lng": -58.75,
         "elevationM": 55.88,
-        "precipitationMm": 4.06
+        "precipitationMm": 118.28
       },
       {
         "id": "POWER_-29.500_-58.125",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.5,
         "lng": -58.125,
         "elevationM": 85.25,
-        "precipitationMm": 4.67
+        "precipitationMm": 57.76
       },
       {
         "id": "POWER_-29.500_-57.500",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.5,
         "lng": -57.5,
         "elevationM": 68.48,
-        "precipitationMm": 5.88
+        "precipitationMm": 41.8
       },
       {
         "id": "POWER_-29.500_-56.875",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.5,
         "lng": -56.875,
         "elevationM": 63.74,
-        "precipitationMm": 6.08
+        "precipitationMm": 58.65
       },
       {
         "id": "POWER_-29.000_-58.750",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.0,
         "lng": -58.75,
         "elevationM": 56.06,
-        "precipitationMm": 1.92
+        "precipitationMm": 37.58
       },
       {
         "id": "POWER_-29.000_-58.125",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.0,
         "lng": -58.125,
         "elevationM": 72.95,
-        "precipitationMm": 2.11
+        "precipitationMm": 17.22
       },
       {
         "id": "POWER_-29.000_-57.500",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.0,
         "lng": -57.5,
         "elevationM": 71.59,
-        "precipitationMm": 5.51
+        "precipitationMm": 21.76
       },
       {
         "id": "POWER_-29.000_-56.875",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -29.0,
         "lng": -56.875,
         "elevationM": 67.58,
-        "precipitationMm": 8.27
+        "precipitationMm": 40.28
       },
       {
         "id": "POWER_-28.500_-58.750",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.5,
         "lng": -58.75,
         "elevationM": 60.68,
-        "precipitationMm": 1.64
+        "precipitationMm": 13.91
       },
       {
         "id": "POWER_-28.500_-58.125",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.5,
         "lng": -58.125,
         "elevationM": 64.4,
-        "precipitationMm": 1.18
+        "precipitationMm": 12.03
       },
       {
         "id": "POWER_-28.500_-57.500",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.5,
         "lng": -57.5,
         "elevationM": 65.23,
-        "precipitationMm": 3.0
+        "precipitationMm": 16.36
       },
       {
         "id": "POWER_-28.500_-56.875",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.5,
         "lng": -56.875,
         "elevationM": 69.15,
-        "precipitationMm": 7.21
+        "precipitationMm": 23.46
       },
       {
         "id": "POWER_-28.500_-56.250",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.5,
         "lng": -56.25,
         "elevationM": 76.36,
-        "precipitationMm": 9.48
+        "precipitationMm": 26.26
       },
       {
         "id": "POWER_-28.000_-58.750",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.0,
         "lng": -58.75,
         "elevationM": 58.27,
-        "precipitationMm": 3.23
+        "precipitationMm": 12.48
       },
       {
         "id": "POWER_-28.000_-58.125",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.0,
         "lng": -58.125,
         "elevationM": 69.18,
-        "precipitationMm": 2.27
+        "precipitationMm": 12.08
       },
       {
         "id": "POWER_-28.000_-57.500",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.0,
         "lng": -57.5,
         "elevationM": 67.78,
-        "precipitationMm": 4.18
+        "precipitationMm": 14.19
       },
       {
         "id": "POWER_-28.000_-56.875",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.0,
         "lng": -56.875,
         "elevationM": 69.44,
-        "precipitationMm": 7.42
+        "precipitationMm": 12.9
       },
       {
         "id": "POWER_-28.000_-56.250",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -28.0,
         "lng": -56.25,
         "elevationM": 98.82,
-        "precipitationMm": 10.89
+        "precipitationMm": 12.69
       },
       {
         "id": "POWER_-27.500_-58.750",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -27.5,
         "lng": -58.75,
         "elevationM": 55.8,
-        "precipitationMm": 4.53
+        "precipitationMm": 12.5
       },
       {
         "id": "POWER_-27.500_-58.125",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -27.5,
         "lng": -58.125,
         "elevationM": 64.37,
-        "precipitationMm": 6.4
+        "precipitationMm": 12.22
       },
       {
         "id": "POWER_-27.500_-57.500",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -27.5,
         "lng": -57.5,
         "elevationM": 67.31,
-        "precipitationMm": 7.87
+        "precipitationMm": 11.49
       },
       {
         "id": "POWER_-27.500_-56.875",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -27.5,
         "lng": -56.875,
         "elevationM": 73.37,
-        "precipitationMm": 9.02
+        "precipitationMm": 5.46
       },
       {
         "id": "POWER_-27.500_-56.250",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "lat": -27.5,
         "lng": -56.25,
         "elevationM": 101.43,
-        "precipitationMm": 9.51
+        "precipitationMm": 4.91
       }
     ]
   },
@@ -7719,10 +7890,10 @@
   "quality": {
     "canonicalInaInventory": "pub/datos/estaciones",
     "inaInventoryDifference": 21,
-    "primaryHeightCount": 46,
+    "primaryHeightCount": 56,
     "primaryHeightSourceCounts": {
       "ina": 35,
-      "snih": 0,
+      "snih": 10,
       "salto": 11
     },
     "noCrossSourceAveraging": true,

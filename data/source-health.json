@@ -2,8 +2,8 @@
   {
     "id": "rain",
     "status": "OK",
-    "lastUpdate": "2026-12-18",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastUpdate": "2026-12-21",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "89 registros propios"
@@ -11,8 +11,8 @@
   {
     "id": "ina",
     "status": "OK",
-    "lastUpdate": "2026-12-21T20:22:24Z",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastUpdate": "2026-12-22T18:07:16Z",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "35 lecturas observadas"
@@ -20,8 +20,8 @@
   {
     "id": "snih",
     "status": "OK",
-    "lastUpdate": "2026-12-21T20:22:24Z",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastUpdate": "2026-12-22T18:07:16Z",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "26 lecturas preliminares"
@@ -29,8 +29,8 @@
   {
     "id": "salto",
     "status": "OK",
-    "lastUpdate": "2026-12-21T20:22:24Z",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastUpdate": "2026-12-22T18:07:16Z",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "11 lecturas observadas"
@@ -38,8 +38,8 @@
   {
     "id": "nasa",
     "status": "OK",
-    "lastUpdate": "2026-12-19",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastUpdate": "2026-12-20",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "28 celdas modeladas"
@@ -47,8 +47,8 @@
   {
     "id": "geoglows",
     "status": "OK",
-    "lastUpdate": "2026-12-21T20:22:24Z",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastUpdate": "2026-12-22T18:07:16Z",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "48 nodos disponibles"
@@ -56,8 +56,8 @@
   {
     "id": "viirs",
     "status": "OK",
-    "lastUpdate": "2026-12-19",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastUpdate": "2026-12-21",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "1 referencia satelital"
@@ -65,8 +65,8 @@
   {
     "id": "opera",
     "status": "OK",
-    "lastUpdate": "2026-12-18",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastUpdate": "2026-12-21",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "1 referencia satelital"
@@ -75,7 +75,7 @@
     "id": "gfm",
     "status": "OK",
     "lastUpdate": "2026-12-21",
-    "lastValidation": "2026-12-21T20:22:31.218Z",
+    "lastValidation": "2026-12-22T18:07:50.820Z",
     "responseTimeMs": null,
     "availability": "Instantánea local disponible",
     "message": "1 referencia satelital"

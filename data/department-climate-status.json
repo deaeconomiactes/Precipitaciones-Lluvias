@@ -1,8 +1,8 @@
 [
   {
     "department": "Bella Vista",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 5.4,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 25.6,
     "coverage7d": "3/7",
     "rain15dMm": 85.6,
@@ -17,12 +17,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Beron de Astrada",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 13.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 13.0,
     "coverage7d": "1/7",
     "rain15dMm": 91.0,
@@ -37,12 +37,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Capital",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 6.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 8.0,
     "coverage7d": "2/7",
     "rain15dMm": 69.5,
@@ -57,11 +57,11 @@
     "monthlyCategory": "Por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Concepcion",
-    "referenceDateDaily": "2026-12-29",
+    "referenceDateDaily": "2026-12-30",
     "rainLastDateMm": null,
     "rain7dMm": null,
     "coverage7d": "0/7",
@@ -77,18 +77,18 @@
     "monthlyCategory": "Muy por debajo",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Curuzu Cuatia",
-    "referenceDateDaily": "2026-12-29",
+    "referenceDateDaily": "2026-12-30",
     "rainLastDateMm": null,
     "rain7dMm": 40.0,
     "coverage7d": "1/7",
     "rain15dMm": 149.5,
     "coverage15d": "4/15",
-    "rain30dMm": 541.5,
-    "coverage30d": "13/30",
+    "rain30dMm": 491.5,
+    "coverage30d": "12/30",
     "monthlyReference": "Diciembre 2026",
     "monthlyObservedMm": 491.5,
     "monthlyHistoricalAvgMm": 169.17,
@@ -97,12 +97,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Empedrado",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 35.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 35.0,
     "coverage7d": "1/7",
     "rain15dMm": 95.0,
@@ -117,18 +117,18 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Esquina",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 85.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 124.0,
     "coverage7d": "4/7",
     "rain15dMm": 268.0,
     "coverage15d": "7/15",
-    "rain30dMm": 545.25,
-    "coverage30d": "13/30",
+    "rain30dMm": 521.75,
+    "coverage30d": "12/30",
     "monthlyReference": "Diciembre 2026",
     "monthlyObservedMm": 521.75,
     "monthlyHistoricalAvgMm": 155.01,
@@ -137,11 +137,11 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "General Alvear",
-    "referenceDateDaily": "2026-12-29",
+    "referenceDateDaily": "2026-12-30",
     "rainLastDateMm": null,
     "rain7dMm": null,
     "coverage7d": "0/7",
@@ -157,16 +157,16 @@
     "monthlyCategory": "Muy por debajo",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "General Paz",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 15.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 15.0,
     "coverage7d": "1/7",
-    "rain15dMm": 240.3,
-    "coverage15d": "4/15",
+    "rain15dMm": 137.6,
+    "coverage15d": "3/15",
     "rain30dMm": 479.16,
     "coverage30d": "12/30",
     "monthlyReference": "Diciembre 2026",
@@ -177,12 +177,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Goya",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 85.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 128.0,
     "coverage7d": "3/7",
     "rain15dMm": 222.0,
@@ -197,16 +197,16 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Itati",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 23.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 30.4,
     "coverage7d": "2/7",
-    "rain15dMm": 294.0,
-    "coverage15d": "4/15",
+    "rain15dMm": 128.8,
+    "coverage15d": "3/15",
     "rain30dMm": 721.5,
     "coverage30d": "12/30",
     "monthlyReference": "Diciembre 2026",
@@ -217,12 +217,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Ituzaingo",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 10.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 71.0,
     "coverage7d": "3/7",
     "rain15dMm": 142.65,
@@ -237,12 +237,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Lavalle",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 6.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 23.5,
     "coverage7d": "2/7",
     "rain15dMm": 56.24,
@@ -257,38 +257,38 @@
     "monthlyCategory": "En torno al promedio",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Mburucuya",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 12.5,
-    "rain7dMm": 27.5,
-    "coverage7d": "2/7",
-    "rain15dMm": 68.75,
-    "coverage15d": "4/15",
-    "rain30dMm": 283.75,
-    "coverage30d": "9/30",
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": 20.0,
+    "rain7dMm": 47.5,
+    "coverage7d": "3/7",
+    "rain15dMm": 88.75,
+    "coverage15d": "5/15",
+    "rain30dMm": 303.75,
+    "coverage30d": "10/30",
     "monthlyReference": "Diciembre 2026",
-    "monthlyObservedMm": 283.75,
-    "monthlyHistoricalAvgMm": 173.69,
-    "monthlyDifferenceMm": 110.06,
-    "monthlyDifferencePct": 63.37,
+    "monthlyObservedMm": 303.75,
+    "monthlyHistoricalAvgMm": 174.33,
+    "monthlyDifferenceMm": 129.42,
+    "monthlyDifferencePct": 74.23,
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Mercedes",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 7.67,
-    "rain7dMm": 50.42,
-    "coverage7d": "5/7",
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
+    "rain7dMm": 48.67,
+    "coverage7d": "4/7",
     "rain15dMm": 166.5,
     "coverage15d": "9/15",
-    "rain30dMm": 472.25,
-    "coverage30d": "18/30",
+    "rain30dMm": 463.25,
+    "coverage30d": "17/30",
     "monthlyReference": "Diciembre 2026",
     "monthlyObservedMm": 463.25,
     "monthlyHistoricalAvgMm": 166.12,
@@ -297,14 +297,14 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Monte Caseros",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 47.0,
-    "rain7dMm": 171.62,
-    "coverage7d": "4/7",
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
+    "rain7dMm": 145.12,
+    "coverage7d": "3/7",
     "rain15dMm": 310.45,
     "coverage15d": "7/15",
     "rain30dMm": 735.78,
@@ -317,12 +317,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Paso de los Libres",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 15.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 62.0,
     "coverage7d": "3/7",
     "rain15dMm": 143.8,
@@ -337,11 +337,11 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Saladas",
-    "referenceDateDaily": "2026-12-29",
+    "referenceDateDaily": "2026-12-30",
     "rainLastDateMm": null,
     "rain7dMm": null,
     "coverage7d": "0/7",
@@ -357,11 +357,11 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "San Cosme",
-    "referenceDateDaily": "2026-12-29",
+    "referenceDateDaily": "2026-12-30",
     "rainLastDateMm": null,
     "rain7dMm": null,
     "coverage7d": "0/7",
@@ -377,11 +377,11 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "San Luis del Palmar",
-    "referenceDateDaily": "2026-12-29",
+    "referenceDateDaily": "2026-12-30",
     "rainLastDateMm": null,
     "rain7dMm": null,
     "coverage7d": "0/7",
@@ -397,16 +397,16 @@
     "monthlyCategory": "Muy por debajo",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "San Martin",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 14.97,
-    "rain7dMm": 47.29,
-    "coverage7d": "6/7",
-    "rain15dMm": 169.47,
-    "coverage15d": "11/15",
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
+    "rain7dMm": 46.29,
+    "coverage7d": "5/7",
+    "rain15dMm": 167.72,
+    "coverage15d": "10/15",
     "rain30dMm": 346.76,
     "coverage30d": "21/30",
     "monthlyReference": "Diciembre 2026",
@@ -417,12 +417,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "San Miguel",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 17.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 75.0,
     "coverage7d": "5/7",
     "rain15dMm": 209.0,
@@ -437,12 +437,12 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "San Roque",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 41.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 57.0,
     "coverage7d": "3/7",
     "rain15dMm": 170.5,
@@ -457,16 +457,16 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Santo Tome",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 16.2,
-    "rain7dMm": 87.48,
-    "coverage7d": "6/7",
-    "rain15dMm": 376.55,
-    "coverage15d": "13/15",
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
+    "rain7dMm": 77.73,
+    "coverage7d": "5/7",
+    "rain15dMm": 352.74,
+    "coverage15d": "12/15",
     "rain30dMm": 668.94,
     "coverage30d": "26/30",
     "monthlyReference": "Diciembre 2026",
@@ -477,18 +477,18 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   },
   {
     "department": "Sauce",
-    "referenceDateDaily": "2026-12-29",
-    "rainLastDateMm": 39.0,
+    "referenceDateDaily": "2026-12-30",
+    "rainLastDateMm": null,
     "rain7dMm": 81.0,
     "coverage7d": "2/7",
     "rain15dMm": 146.0,
     "coverage15d": "5/15",
-    "rain30dMm": 389.0,
-    "coverage30d": "8/30",
+    "rain30dMm": 369.0,
+    "coverage30d": "7/30",
     "monthlyReference": "Diciembre 2026",
     "monthlyObservedMm": 369.0,
     "monthlyHistoricalAvgMm": 181.57,
@@ -497,6 +497,6 @@
     "monthlyCategory": "Muy por encima",
     "sourceDaily": "rainfall-daily-combined",
     "sourceMonthly": "base mensual combinada",
-    "updatedAt": "2026-12-30T19:49:57"
+    "updatedAt": "2026-12-30T21:31:59"
   }
 ]
